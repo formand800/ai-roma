@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анатомия промпта · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html" class="is-active"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 02 · 7 минут чтения</span>
+      <h1>Промпт: <em>пять блоков</em>,<br>после которых AI не промахивается.</h1>
+      <p class="lead">
+        Главная статья базы. <span class="term" data-tip="Промпт — текст-задание, который ты даёшь AI. От промпта зависит 90% качества ответа.">Промпт</span> —
+        это техзадание для нейросети. Чем точнее ТЗ, тем меньше «не так понял».
+        Здесь — пять блоков, из которых собирается рабочий промпт, и один лайфхак,
+        после которого ты перестанешь писать их сами.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~7 мин</span>
+        <span class="pill-meta"><span class="k">сложность</span>низкая</span>
+        <span class="pill-meta"><span class="k">польза</span>максимум</span>
+        <span class="pill-meta"><span class="k">тест</span>5 вопросов</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/02-prompt-anatomy.png" alt="Структура промпта: пять стеклянных карточек в ряд — КТО Я, ЗАДАЧА, НЕ НУЖНО, ФОРМАТ, КОНТЕКСТ — ведущих к облаку AI">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 02</div>
+        <div class="ph-name">Анатомия промпта в виде потока</div>
+        <p class="ph-prompt">Premium liquid-glass illustration. Пять стеклянных карточек в ряд, соединённых стрелками: КТО Я → ЗАДАЧА → НЕ НУЖНО → ФОРМАТ → КОНТЕКСТ. Дальше — стрелка в облако AI и итоговый документ «Результат · 0 промахов».</p>
+        <span class="ph-file">images/02-prompt-anatomy.png</span>
+      </div>
+      <span class="badge">5 блоков · 0 промахов</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head">
+      <span class="e">Содержание</span>
+      <a href="index.html">↩ карта</a>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Основа</p>
+      <ul class="toc-list">
+        <li><a href="#what"><span class="num">01</span><span class="ttl">Что такое промпт</span></a></li>
+        <li><a href="#five"><span class="num">02</span><span class="ttl">Пять блоков</span></a></li>
+        <li><a href="#template"><span class="num">03</span><span class="ttl">Шаблон</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Лайфхак</p>
+      <ul class="toc-list">
+        <li><a href="#hack"><span class="num">04</span><span class="ttl">Главный приём</span></a></li>
+        <li><a href="#mistakes"><span class="num">05</span><span class="ttl">Типичные ошибки</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">В работу</p>
+      <ul class="toc-list">
+        <li><a href="#ba"><span class="num">06</span><span class="ttl">До и после</span></a></li>
+        <li><a href="#test"><span class="num">07</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Foundation</span>
+      <span><b>Версия</b> 2.0</span>
+      <span><b>Связано</b> <a class="link" href="claude-md.html">CLAUDE.md</a></span>
+    </div>
+
+    <h2 id="what"><span class="num">01</span> Что такое промпт без понтов</h2>
+    <p>
+      Промпт — это техзадание. Точно такое же, какое ты пишешь подрядчику, сотруднику
+      или дизайнеру на фрилансе. Просто адресат — программа.
+    </p>
+    <p>
+      У ТЗ есть свойство: чем оно лучше написано, тем меньше потом «не так понял».
+      У промпта так же. Никакой магии — просто текст, который читает машина.
+    </p>
+
+    <div class="aside lavender">
+      <div class="lbl">главная аналогия (повторим)</div>
+      <p>Нейросеть — это <strong>очень умный сотрудник без памяти и контекста</strong>. Он всё знает, но не знает тебя. Если объясняешь нормально — работает как сениор. Если плохо — догадывается. Догадывается умно, но <em>не туда</em>.</p>
+    </div>
+
+    <h2 id="five"><span class="num">02</span> Пять блоков, которых хватает почти всегда</h2>
+    <p>Если в твоём промпте есть эти пять — AI справится с большинством задач. Если хотя бы одного нет — будет догадываться.</p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">Кто я · контекст роли</div>
+        <div class="st-text">«Я предприниматель в РФ, веду тендеры на B2B-Center, оборудование из Китая.» Без этого AI пишет в среднем для всех.</div>
+      </li>
+      <li>
+        <div class="st-title">Что мне нужно · одной фразой</div>
+        <div class="st-text">«Опиши мой бизнес-процесс закупок». Если задача длиннее одной фразы — она составная и её надо разбить.</div>
+      </li>
+      <li>
+        <div class="st-title">Что не нужно · ограничения</div>
+        <div class="st-text">«Не углубляйся в юридические детали», «не предлагай SaaS — у меня Excel». AI любит быть полезным сверх задания. Если не запрещать — будет.</div>
+      </li>
+      <li>
+        <div class="st-title">Формат результата</div>
+        <div class="st-text">«Excel», «Markdown», «список из 10 пунктов», «текст письма». Не сказали — получите свободную форму. Двойная работа.</div>
+      </li>
+      <li>
+        <div class="st-title">Контекст ситуации · самый важный блок</div>
+        <div class="st-text">Все детали, которые делают твою задачу — твоей. География, ниша, инструменты, что уже пробовал.</div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <div class="lbl">парадокс</div>
+      <p>Пункт 5 — <strong>важнее всех остальных вместе</strong>. Хороший промпт без контекста хуже корявого с контекстом. Если бы пришлось выбрать один блок из пяти — оставили бы контекст.</p>
+    </div>
+
+    <h2 id="template"><span class="num">03</span> Шаблон. Скопируй и пользуйся.</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[КТО Я]</span>
+<span class="v">{кратко: роль, ниша, география}</span>
+
+<span class="h">[ЗАДАЧА]</span>
+<span class="v">{что нужно — одной фразой}</span>
+
+<span class="h">[ОГРАНИЧЕНИЯ]</span>
+<span class="v">{что не нужно делать, чего избегать}</span>
+
+<span class="h">[ФОРМАТ РЕЗУЛЬТАТА]</span>
+<span class="v">{Excel / Markdown / список / письмо / схема}</span>
+
+<span class="h">[КОНТЕКСТ]</span>
+<span class="v">{все важные детали: данные, инструменты, что пробовал}</span>
+
+<span class="com">// Если первое обращение по новой задаче — допиши:</span>
+<span class="h">[РЕЖИМ]</span> Сначала задай мне 5 уточняющих
+вопросов. Не отвечай по существу до моих ответов.</pre>
+    </div>
+
+    <p>На главной странице есть <a class="link" href="index.html#builder">мини-конструктор</a> — собирает шаблон вживую под твою задачу.</p>
+
+    <h2 id="hack"><span class="num">04</span> Главный приём · «не пиши промпт сам»</h2>
+    <p>Самый ценный лайфхак в курсе. Он экономит ~80% времени на формулировку.</p>
+
+    <div class="bigquote">
+      <p>
+        Я не сразу гружу нейросетку задачей. Я ей сначала говорю:
+        «Напиши мне промпт, который сделает X» — и просто болтаю голосом
+        тридцать секунд. Она выдаёт огромный текст, который я бы сам думал минут десять.
+      </p>
+      <div class="by">Дима · 14:30 · запись от 01.05.2026</div>
+    </div>
+
+    <h3>Как это работает на практике</h3>
+    <ol class="steps">
+      <li>
+        <div class="st-title">Открываешь ChatGPT-5 (бесплатный)</div>
+        <div class="st-text">Это самая дешёвая комнатка для болтовни. Лимиты огромные.</div>
+      </li>
+      <li>
+        <div class="st-title">Говоришь голосом</div>
+        <div class="st-text">«Напиши мне промпт, который сделает X. Вот детали…» — дальше произвольно. Можно с паузами и «короче».</div>
+      </li>
+      <li>
+        <div class="st-title">Получаешь готовый промпт</div>
+        <div class="st-text">AI выдаёт структурированный текст со всеми пятью блоками. Часто лучше, чем ты бы сам написал.</div>
+      </li>
+      <li>
+        <div class="st-title">Читаешь, поправляешь 1–2 строчки</div>
+        <div class="st-text">«Не топ-3 идеи, а топ-100». Меняешь строку. Готово.</div>
+      </li>
+      <li>
+        <div class="st-title">Копируешь в нужную модель</div>
+        <div class="st-text">Например, в Claude Sonnet — для основной работы.</div>
+      </li>
+    </ol>
+
+    <div class="aside mint">
+      <div class="lbl">почему это работает</div>
+      <p>Главная сложность промпта — не «как красиво сформулировать», а «как ничего не забыть». AI отлично помнит структуру всех пяти блоков. Ты — нет. Отдай ему черновую работу.</p>
+    </div>
+
+    <h2 id="mistakes"><span class="num">05</span> Четыре способа промахнуться</h2>
+    <p>Типичные ошибки, после которых AI выдаёт бесполезное и кажется, что «AI пока не такой умный».</p>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">ошибка 01</span>
+        <h4>Слишком общая постановка</h4>
+        <p>«Помоги с закупками». Получишь ответ для среднего бизнеса в среднем мире. Полезного — 0%.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 02</span>
+        <h4>Нет контекста</h4>
+        <p>Не сказали страну, нишу, инструменты. AI выберет дефолт. Дефолт почти никогда — это вы.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 03</span>
+        <h4>Не задан формат</h4>
+        <p>Хотел Excel — не сказал — получил текст. Потом отдельно просишь «в таблицу». Двойная работа.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 04</span>
+        <h4>Не запретил лишнее</h4>
+        <p>AI разогнался: 7 вариантов, юр-комментарий, риски на 3 страницы. Если не запрещать — будет.</p>
+      </article>
+    </div>
+
+    <h2 id="ba"><span class="num">06</span> До и после на одной задаче</h2>
+    <p>Чтобы видна разница — одна и та же задача в плохой формулировке и хорошей.</p>
+
+    <h3>Задача: «Помоги с тендером»</h3>
+    <div class="compare">
+      <div class="col bad">
+        <div class="lbl">До · 7 слов, ноль контекста</div>
+        <p><code class="inline">Помоги мне с тендером, нужна таблица.</code></p>
+        <p style="font-size: 13.5px; color: var(--ink-3);">AI: «Конечно! Какой? Где? Какая таблица?..» — 4 итерации уточнений.</p>
+      </div>
+      <div class="col ok">
+        <div class="lbl">После · 5 блоков</div>
+        <p style="font-size: 13.5px;"><strong>[Кто я]</strong> Закупщик, B2B-Center, Cisco-аналоги из Китая.<br>
+        <strong>[Задача]</strong> Сделай Excel-шаблон расчёта тендера.<br>
+        <strong>[Не нужно]</strong> Не предлагай ERP — у меня Excel.<br>
+        <strong>[Формат]</strong> .xlsx: настройки сверху, расчёт ниже.<br>
+        <strong>[Контекст]</strong> Маржа ≥30%, курс ставлю руками.</p>
+        <p style="font-size: 13.5px; color: var(--ink-3);">AI: готовый файл за 30 секунд.</p>
+      </div>
+    </div>
+
+    <div class="aside lavender">
+      <div class="lbl">метрика разницы</div>
+      <p>В первом случае на финал уходит ~30 минут. Во втором — ~3 минуты до черновика и ~10 на полировку. <strong>Сэкономлено 17 минут на каждом тендере.</strong> Помножь на количество в неделю.</p>
+    </div>
+
+    <h2 id="test"><span class="num">07</span> Викторина · что усвоили</h2>
+
+    <div class="final-test" id="ft-02">
+      <span class="ft-tag">Тест · 5 вопросов</span>
+      <p class="ft-title">Проверка · Анатомия промпта</p>
+      <p class="ft-desc">После «Проверить» — оценка с пояснением по каждому ответу.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 5</span>
+        <p class="ft-q-text">Сколько блоков в рабочем промпте?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qb1" value="a"><span>3 — кто я, что хочу, формат.</span></label>
+          <label><input type="radio" name="qb1" value="b"><span>5 — кто я, задача, не нужно, формат, контекст.</span></label>
+          <label><input type="radio" name="qb1" value="c"><span>7 — чем больше, тем лучше.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Пяти достаточно для большинства задач. Меньше — AI догадывается. Больше — лишний шум.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 5</span>
+        <p class="ft-q-text">Какой блок самый важный?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qb2" value="a"><span>Задача — без неё AI вообще не поймёт что делать.</span></label>
+          <label><input type="radio" name="qb2" value="b"><span>Формат — иначе результат не подходит для работы.</span></label>
+          <label><input type="radio" name="qb2" value="c"><span>Контекст — без него AI работает «вслепую» для среднего бизнеса.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Хороший промпт без контекста хуже корявого с контекстом. Контекст — это всё, что делает задачу твоей, а не «средней по больнице».</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 3 / 5</span>
+        <p class="ft-q-text">Главный лайфхак этого модуля?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qb3" value="a"><span>Писать промпт максимально длинно.</span></label>
+          <label><input type="radio" name="qb3" value="b"><span>Не писать промпт самому — попросить AI его написать голосом.</span></label>
+          <label><input type="radio" name="qb3" value="c"><span>Использовать только модель Opus.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> AI лучше помнит структуру и ничего не упускает. Расскажи голосом — он соберёт промпт за 30 секунд. Ты потом поправишь 1–2 строки.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 4 / 5</span>
+        <p class="ft-q-text">Зачем строка «сначала задай 5 уточняющих вопросов»?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qb4" value="a"><span>Чтобы AI не выдавал документ-предположение, а сам ловил дыры в логике.</span></label>
+          <label><input type="radio" name="qb4" value="b"><span>Чтобы продлить разговор и AI лучше «прогрелся».</span></label>
+          <label><input type="radio" name="qb4" value="c"><span>Это техническое требование Anthropic.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> Без этой строки AI сразу строит документ. Половина — мимо. С ней спрашивает то, что реально меняет результат. Экономит ~80% доработки.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 5 / 5</span>
+        <p class="ft-q-text">Как звучит запрос «Помоги с тендером»?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qb5" value="a"><span>Идеально — кратко и по делу.</span></label>
+          <label><input type="radio" name="qb5" value="b"><span>Нормально — AI разберётся.</span></label>
+          <label><input type="radio" name="qb5" value="c"><span>Плохо — нет контекста, формата, ограничений. AI ответит общими словами и потребуется 4 итерации.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> 7 слов и ноль контекста = средний ответ для среднего бизнеса. Сравни с версией «после» в разделе «До и после».</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="01-why-now.html"><span class="k">← модуль 01</span><span class="t">Зачем сейчас</span></a>
+      <a class="next" href="03-tools.html"><span class="k">дальше →</span><span class="t">Карта инструментов</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 02<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

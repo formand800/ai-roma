@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты в Claude · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html" class="is-active"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 04 · 8 минут чтения</span>
+      <h1>Проекты в Claude:<br><em>ассистент, который тебя помнит</em>.</h1>
+      <p class="lead">
+        Ром, самая частая боль — каждый раз заново объяснять контекст. «Я работаю
+        в…», «у меня в Excel…», «не предлагай мне X».
+        <span class="term" data-tip="Project — папка в Claude, где живёт инструкция, файлы и история чатов. Один раз настроил — и каждый чат внутри стартует с пониманием.">Project</span>
+        решает это раз и навсегда. Один раз положил инструкцию — и все следующие
+        чаты внутри стартуют с понимания.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~8 мин</span>
+        <span class="pill-meta"><span class="k">сложность</span>низкая</span>
+        <span class="pill-meta"><span class="k">тест</span>4 вопроса</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/04-project-structure.png" alt="Стеклянная карточка «Проект» в центре, от неё расходятся линии к карточкам «Инструкции», «Файлы», «Чаты»">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 04</div>
+        <div class="ph-name">Структура Project в Claude</div>
+        <p class="ph-prompt">Premium liquid-glass illustration. Центральная стеклянная карточка «Проект», от неё лучами — три карточки: «Инструкции», «Файлы», «Чаты». Дальше — мелкие карточки задач: «ТЗ», «Excel», «Анализ», «Письмо». Кремовый фон.</p>
+        <span class="ph-file">images/04-project-structure.png</span>
+      </div>
+      <span class="badge">Один раз — навсегда</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head"><span class="e">Содержание</span><a href="index.html">↩ карта</a></div>
+    <div class="toc-group">
+      <p class="toc-group-label">Что и зачем</p>
+      <ul class="toc-list">
+        <li><a href="#what"><span class="num">01</span><span class="ttl">Что такое Project</span></a></li>
+        <li><a href="#workflow"><span class="num">02</span><span class="ttl">Воркфлоу настройки</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Как наполнять</p>
+      <ul class="toc-list">
+        <li><a href="#voice"><span class="num">03</span><span class="ttl">Голосовые → проект</span></a></li>
+        <li><a href="#files"><span class="num">04</span><span class="ttl">Что класть в файлы</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Тест</p>
+      <ul class="toc-list">
+        <li><a href="#test"><span class="num">05</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Foundation</span>
+      <span><b>Версия</b> 2.0</span>
+      <span><b>Связано</b> <a class="link" href="claude-md.html">CLAUDE.md</a></span>
+    </div>
+
+    <h2 id="what"><span class="num">01</span> Что такое Project</h2>
+    <p>«Папка» со своей памятью. Внутри неё:</p>
+
+    <div class="grid grid-3">
+      <article class="glass peach">
+        <span class="e">часть 1</span>
+        <h4>Инструкция</h4>
+        <p>Постоянное «системное сообщение» — файл <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a>. Здесь живёт контекст: кто ты, чем занимаешься, что нельзя.</p>
+      </article>
+      <article class="glass lavender">
+        <span class="e">часть 2</span>
+        <h4>Файлы</h4>
+        <p>Excel, PDF, расшифровки голосовых, скриншоты. Claude видит их во всех чатах проекта.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">часть 3</span>
+        <h4>История чатов</h4>
+        <p>Все разговоры в проекте — с одной памятью. Каждый чат — отдельная задача, контекст общий.</p>
+      </article>
+    </div>
+
+    <h2 id="workflow"><span class="num">02</span> «Один раз настроил → дальше работаешь»</h2>
+    <p>Это та самая последовательность, которую мы прошли с тобой в первый час сессии.</p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">Создаёшь новый проект</div>
+        <div class="st-text">«Закупки B2B-Center», «Маркетинг прачечной» — что угодно. Один проект = одна предметная область.</div>
+      </li>
+      <li>
+        <div class="st-title">Просишь Claude написать инструкцию</div>
+        <div class="st-text">Не пиши её сам. Подробно — в <a class="link" href="claude-md.html">отдельной статье про CLAUDE.md</a>.</div>
+      </li>
+      <li>
+        <div class="st-title">Загружаешь файлы</div>
+        <div class="st-text">Excel-шаблоны, расшифровки голосовых, договоры, скриншоты. Всё, что описывает «как у тебя сейчас».</div>
+      </li>
+      <li>
+        <div class="st-title">Открываешь первый чат</div>
+        <div class="st-text">Можно ставить задачу сразу. Контекст уже есть. Промпт становится в 3 раза короче.</div>
+      </li>
+      <li>
+        <div class="st-title">Дальше — как с сотрудником</div>
+        <div class="st-text">Каждый чат — новая задача. «Сделай ТЗ», «опиши процесс», «найди зоны роста». Без преамбулы.</div>
+      </li>
+    </ol>
+
+    <div class="aside lavender">
+      <div class="lbl">сравнение «до и после»</div>
+      <p><strong>Без проекта.</strong> Каждый чат начинается с 200 слов контекста. AI всё равно периодически забывает, что у тебя за Excel.</p>
+      <p><strong>С проектом.</strong> Чат начинается с задачи в одну строку. AI помнит. Уровень ответов выше с первой реплики.</p>
+    </div>
+
+    <h2 id="voice"><span class="num">03</span> Голосовые → текст → проект</h2>
+    <p>
+      Особенно сильно работает, когда наговариваешь контекст голосом. Это быстрее,
+      чем печатать, и подсознательно ты выкладываешь больше деталей.
+    </p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">Записываешь голосовое 3–5 минут</div>
+        <div class="st-text">Просто рассказываешь, как у тебя всё устроено. Как живому человеку. Это самый ценный контекст.</div>
+      </li>
+      <li>
+        <div class="st-title">Прогоняешь через расшифровку</div>
+        <div class="st-text">Бесплатные боты в Telegram, либо ChatGPT — за минуту получаешь текст.</div>
+      </li>
+      <li>
+        <div class="st-title">Кладёшь текст в проект как файл</div>
+        <div class="st-text">Расшифровка живёт как «знания о компании». Дальше Claude использует во всех задачах.</div>
+      </li>
+    </ol>
+
+    <div class="bigquote">
+      <p>
+        Я по три минуты наговариваю — «вот моя компания, вот процесс закупок, вот как мы тендеры берём».
+        Всё это уходит в проект как контекст. Дальше промпты становятся в три раза короче.
+      </p>
+      <div class="by">Дима · 38:30 · запись от 01.05.2026</div>
+    </div>
+
+    <h2 id="files"><span class="num">04</span> Файлы — что туда класть</h2>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">тип</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">зачем</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Excel-шаблоны</td><td style="padding: 10px 12px;">Чтобы AI понял, как ты сейчас считаешь</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Расшифровки голосовых</td><td style="padding: 10px 12px;">Контекст бизнеса «своими словами»</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Скриншоты процессов</td><td style="padding: 10px 12px;">Когда сложно описать словами</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Договоры / шаблоны писем</td><td style="padding: 10px 12px;">Сохраняет твой стиль и язык</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Регламенты / описание ниши</td><td style="padding: 10px 12px;">База знаний для AI</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">что бесполезно</div>
+      <p><strong>Голосовые .m4a как есть.</strong> Claude их не услышит. Сначала расшифровка → потом в проект. Аудио и видео в проекте «не работают» как контекст.</p>
+    </div>
+
+    <h2 id="test"><span class="num">05</span> Викторина · что усвоили</h2>
+
+    <div class="final-test" id="ft-04">
+      <span class="ft-tag">Тест · 4 вопроса</span>
+      <p class="ft-title">Проверка · Проекты в Claude</p>
+      <p class="ft-desc">Один правильный ответ.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 4</span>
+        <p class="ft-q-text">Зачем создавать Project, а не работать в обычных чатах?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qd1" value="a"><span>Чтобы в чате было больше места для текста.</span></label>
+          <label><input type="radio" name="qd1" value="b"><span>Чтобы каждый новый чат стартовал с понимания контекста, а не с нуля.</span></label>
+          <label><input type="radio" name="qd1" value="c"><span>Это технически быстрее работает.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Без проекта каждый чат начинаешь объяснять «я работаю в…» заново. С проектом — этот контекст автоматически в каждом чате.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 4</span>
+        <p class="ft-q-text">Из чего состоит Project?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qd2" value="a"><span>Только из истории чатов.</span></label>
+          <label><input type="radio" name="qd2" value="b"><span>Только из инструкции CLAUDE.md.</span></label>
+          <label><input type="radio" name="qd2" value="c"><span>Из инструкции, файлов и истории чатов — всё связано общим контекстом.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Три части: системная инструкция (CLAUDE.md), файлы-знания (Excel, расшифровки), история чатов с общей памятью.</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 3 / 4</span>
+        <p class="ft-q-text">Как лучше всего «загрузить» в проект описание твоего бизнеса?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qd3" value="a"><span>Напечатать всё в виде структурированного документа.</span></label>
+          <label><input type="radio" name="qd3" value="b"><span>Записать голосовое 3–5 минут → расшифровка → файл в проект.</span></label>
+          <label><input type="radio" name="qd3" value="c"><span>Загрузить аудиофайл .m4a напрямую — Claude разберётся.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Голосом ты выкладываешь больше деталей за меньше времени. Аудио Claude не слышит — нужна расшифровка.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 4 / 4</span>
+        <p class="ft-q-text">Можно ли загрузить аудиофайл (.m4a) прямо в проект?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qd4" value="a"><span>Технически можно, но Claude его не «услышит» — нужна расшифровка в текст.</span></label>
+          <label><input type="radio" name="qd4" value="b"><span>Да, Claude понимает любые аудиофайлы.</span></label>
+          <label><input type="radio" name="qd4" value="c"><span>Нет, аудио вообще нельзя добавлять в файлы проекта.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> Файл загрузить можно, но как контекст он не сработает. Сначала переведи в текст, потом добавь.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="03-tools.html"><span class="k">← модуль 03</span><span class="t">Карта инструментов</span></a>
+      <a class="next" href="05-case-process.html"><span class="k">дальше →</span><span class="t">Кейс № 1: бизнес-процесс</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 04<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

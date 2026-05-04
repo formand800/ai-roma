@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейс № 2 · Переделать Excel · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html" class="is-active"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 06 · кейс № 2 · 9 минут</span>
+      <h1>Переделать Excel-шаблон<br>тендера <em>за 2 минуты</em>.</h1>
+      <p class="lead">
+        Был «исторический» Excel: 30 позиций, каша из формул понимает только ты.
+        Claude вышел в 5 запросов и переделал шаблон в управляемый: настройки сверху →
+        расчёт снизу → дашборд итогов. <strong>120 формул, 0 ошибок.</strong>
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~9 мин</span>
+        <span class="pill-meta"><span class="k">артефакт</span><a class="file-link xlsx" href="files/шаблон1.xlsx" target="_blank" rel="noopener">шаблон1.xlsx</a></span>
+        <span class="pill-meta"><span class="k">тест</span>4 вопроса</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/06-excel-before-after.png" alt="Сравнение: слева хаотичный Excel, справа — структурированный шаблон с настройками сверху и расчётом ниже">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 06</div>
+        <div class="ph-name">До / После Excel</div>
+        <p class="ph-prompt">Premium split-screen mockup. Слева — хаотичный Excel «ДО» с разноцветными колонками без структуры. Справа — чистый трёхблочный шаблон «ПОСЛЕ»: «Настройки» (4 поля), «Расчёт» (5 строк), «Дашборд» (3 KPI). Тонкая peach-стрелка с подписью «Один промпт · 120 формул · 0 ошибок».</p>
+        <span class="ph-file">images/06-excel-before-after.png</span>
+      </div>
+      <span class="badge">Каша → шаблон · 2 мин</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head"><span class="e">Содержание</span><a href="index.html">↩ карта</a></div>
+    <div class="toc-group">
+      <p class="toc-group-label">Кейс</p>
+      <ul class="toc-list">
+        <li><a href="#before"><span class="num">01</span><span class="ttl">Что было в файле</span></a></li>
+        <li><a href="#route"><span class="num">02</span><span class="ttl">Маршрут переделки</span></a></li>
+        <li><a href="#prompt"><span class="num">03</span><span class="ttl">Готовый промпт</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Результат</p>
+      <ul class="toc-list">
+        <li><a href="#result"><span class="num">04</span><span class="ttl">Что получилось</span></a></li>
+        <li><a href="#next"><span class="num">05</span><span class="ttl">Дальше — авто-забор из ТЗ</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Тест</p>
+      <ul class="toc-list">
+        <li><a href="#mistakes"><span class="num">06</span><span class="ttl">Ошибки</span></a></li>
+        <li><a href="#test"><span class="num">07</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Кейс</span>
+      <span><b>Файл</b> <a class="file-link xlsx" href="files/шаблон1.xlsx" target="_blank" rel="noopener">шаблон1.xlsx</a></span>
+      <span><b>Версия</b> 2.0</span>
+    </div>
+
+    <h2 id="before"><span class="num">01</span> Что было в исходном файле</h2>
+    <p>Классический «Excel, который рос вместе с бизнесом». Каждый новый тендер дописывал колонку, каждый новый руководитель — свой блок. Считает правильно, но трогать страшно.</p>
+
+    <div class="grid grid-3">
+      <article class="glass peach">
+        <span class="e">структура</span>
+        <h4>Колонки в произвольном порядке</h4>
+        <p>Цена в юанях, курс, доставка, маржа, рынок, цена за единицу — всё на одном листе вперемешку.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">логика</span>
+        <h4>Формулы внутри 30+ строк</h4>
+        <p>Курс зашит в каждую формулу. Маржу меняешь вручную. Если тендер по другой логике — копируешь файл.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">эффект</span>
+        <h4>Передать никому нельзя</h4>
+        <p>Процесс держится на одном человеке. Полтора дня объяснений, чтобы новый сотрудник просто разобрался.</p>
+      </article>
+    </div>
+
+    <h2 id="route"><span class="num">02</span> Маршрут переделки</h2>
+    <p>Тот же подход, что в кейсе с процессом — но теперь над файлом.</p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">Кладёшь старый файл в проект</div>
+        <div class="st-text">Прямо .xlsx — Claude умеет читать. В 1–2 строки объясняешь, как ты им сейчас пользуешься.</div>
+      </li>
+      <li>
+        <div class="st-title">Просишь AI «упростить шаблон»</div>
+        <div class="st-text">Не «переделай», а ставишь задачу на смысл: «настройки в один блок, расчёт в другой, итоги в третий».</div>
+      </li>
+      <li>
+        <div class="st-title">AI выдаёт первый вариант</div>
+        <div class="st-text">Уже структурированный: блок «настройки», блок «расчёт», блок «итоги». Формулы переписаны.</div>
+      </li>
+      <li>
+        <div class="st-title">Просишь верификацию</div>
+        <div class="st-text">«Сверь все формулы, проверь себя, найди расхождения». Это другая модель — Opus или режим reasoning. Реально проверяет.</div>
+      </li>
+      <li>
+        <div class="st-title">Получаешь готовый шаблон</div>
+        <div class="st-text"><strong>120 формул. 0 ошибок.</strong> На главной — настройки. Внизу — результат. Меняешь курс и маржу — остальное считается само.</div>
+      </li>
+    </ol>
+
+    <h2 id="prompt"><span class="num">03</span> Готовый промпт для переделки Excel</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Переделай приложенный Excel-шаблон расчёта тендера в управляемый.
+
+<span class="h">[ЦЕЛИ]</span>
+1. Все настройки (курс, маржа, доставка, НДС, таможня) — на главную,
+   в один блок «Настройки».
+2. Расчёт по позициям — отдельный блок ниже.
+3. Сверху-сверху — дашборд итогов: сумма продаж, маржа в %,
+   маржа в деньгах, дельта.
+4. Пользователь не лезет в формулы. Меняет только настройки и
+   вводные данные по позициям.
+
+<span class="h">[ПРОВЕРКА]</span>
+В конце сверь все формулы. Если есть расхождения — поправь и
+напиши, что именно поменял.
+
+<span class="h">[ФОРМАТ]</span>
+Готовый .xlsx + краткое описание изменений списком.</pre>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">главное правило</div>
+      <p><strong>Задача на смысл, а не на действия.</strong> Не «вынеси колонку H в блок A1:A5» — AI запутается. А «настройки сверху, расчёт ниже, итоги в дашборд» — он сам выбирает, как это сделать.</p>
+    </div>
+
+    <h2 id="result"><span class="num">04</span> Что получилось</h2>
+    <p>Один файл на 4 листах. Главная — настройки + дашборд. Дальше — расчёт. Заполняется за 5 минут на тендер.</p>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">блок</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">что внутри</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">кто заполняет</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Настройки</b></td><td style="padding: 10px 12px;">Курс юань→рубль, наценка, доставка/кг, НДС, таможня</td><td style="padding: 10px 12px;">Один раз — ты. Перезаполняешь при изменении курса/маржи.</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Позиции</b></td><td style="padding: 10px 12px;">Наименование, кол-во, вес, цена в юанях</td><td style="padding: 10px 12px;">Каждый тендер — копируешь из ТЗ или AI вынимает из PDF</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Расчёт</b></td><td style="padding: 10px 12px;">Закупка, доставка, итоговая цена, цена для клиента</td><td style="padding: 10px 12px;">Считается автоматически</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Дашборд</b></td><td style="padding: 10px 12px;">Сумма закупки, продажи, маржа в %, маржа в ₽</td><td style="padding: 10px 12px;">Считается автоматически</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid grid-3" style="margin-top: 14px;">
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--ink); font-family: 'JetBrains Mono', monospace;">120</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">формул</div>
+      </div>
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--mint); font-family: 'JetBrains Mono', monospace;">0</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">ошибок после верификации</div>
+      </div>
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--ink); font-family: 'JetBrains Mono', monospace;">2 мин</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">от старого файла до рабочего</div>
+      </div>
+    </div>
+
+    <h2 id="next"><span class="num">05</span> Дальше — авто-забор из ТЗ</h2>
+    <p>Когда шаблон управляемый, появляется логичное продолжение: пусть AI сам забирает позиции из <span class="term" data-tip="ТЗ — техническое задание тендера. PDF на 5–15 страниц со списком оборудования и требований.">ТЗ</span> тендера.</p>
+
+    <div class="bigquote">
+      <p>
+        Он может брать данные с площадки — из технического задания по тендеру.
+        Количество, наименования — всё в ТЗ лежит. Дальше уже сам Claude забирает
+        и подкладывает в твой шаблон.
+      </p>
+      <div class="by">Дима · 1:16:30 · запись от 01.05.2026</div>
+    </div>
+
+    <div class="aside mint">
+      <div class="lbl">связка для следующего шага</div>
+      <p>Скриншот / PDF тендера → AI извлекает позиции → подкладывает в твой .xlsx-шаблон → автоматически считает маржу. Если &lt; 35% — тендер сразу не идёшь. Полминуты вместо 30. Об этом подробно в <a class="link" href="07-growth-zones.html">модуле 07</a> (идея №4 — AI-парсер).</p>
+    </div>
+
+    <h2 id="mistakes"><span class="num">06</span> Типичные ошибки</h2>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Не проверять формулы</h4>
+        <p>AI иногда «оптимизирует» под себя. Просит верификацию явно — сравнит исходный и новый.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Слишком много за один проход</h4>
+        <p>Не «переделай Excel и сразу автозабор из ТЗ». Сначала шаблон. Потом отдельный чат — про автозабор.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Не объяснить, как пользуешься</h4>
+        <p>Без контекста «я заполняю позиции, остальное само» AI вынесет лишние блоки на главную.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Использовать Haiku</h4>
+        <p>На переделке шаблона — Sonnet или Opus. Haiku не вытянет. Excel-задачи требуют размышлений.</p>
+      </article>
+    </div>
+
+    <h2 id="test"><span class="num">07</span> Викторина · что усвоили</h2>
+
+    <div class="final-test" id="ft-06">
+      <span class="ft-tag">Тест · 4 вопроса</span>
+      <p class="ft-title">Проверка · Переделать Excel</p>
+      <p class="ft-desc">Один правильный ответ.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 4</span>
+        <p class="ft-q-text">Как ставить задачу AI на переделку Excel?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qf1" value="a"><span>Технически: «вынеси колонку H в блок A1:A5».</span></label>
+          <label><input type="radio" name="qf1" value="b"><span>На смысл: «настройки сверху, расчёт ниже, дашборд итогов».</span></label>
+          <label><input type="radio" name="qf1" value="c"><span>Просто «сделай нормально, ты же AI».</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Задача на смысл — AI сам решает, как это сделать в Excel. Технически — путаешь его адресами ячеек. «Сделай нормально» — слишком общо.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 4</span>
+        <p class="ft-q-text">Сколько формул AI смог проверить без ошибок в нашем кейсе?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qf2" value="a"><span>10 — большего AI пока не умеет.</span></label>
+          <label><input type="radio" name="qf2" value="b"><span>30 — это лимит.</span></label>
+          <label><input type="radio" name="qf2" value="c"><span>120 — все 120 формул, 0 ошибок после верификации.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Если попросить «сверь все формулы и найди расхождения» — реально проверяет каждую. У нас вышло 120 формул и 0 ошибок.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 3 / 4</span>
+        <p class="ft-q-text">Какая модель Claude подходит для переделки Excel-шаблона?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qf3" value="a"><span>Sonnet или Opus — Excel-задачи требуют размышлений.</span></label>
+          <label><input type="radio" name="qf3" value="b"><span>Haiku — она быстрее и дешевле.</span></label>
+          <label><input type="radio" name="qf3" value="c"><span>Любая, разницы нет.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> Haiku — для простых задач (сортировка, формулировки). На переделке шаблона со 120 формулами она не вытянет.</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 4 / 4</span>
+        <p class="ft-q-text">Можно ли в одном промпте сразу попросить «переделай Excel и сделай автозабор позиций из ТЗ»?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qf4" value="a"><span>Да — чем больше задач, тем лучше AI разберётся.</span></label>
+          <label><input type="radio" name="qf4" value="b"><span>Не стоит — это две разные задачи. Сначала шаблон, потом отдельный чат про автозабор.</span></label>
+          <label><input type="radio" name="qf4" value="c"><span>Да, но только в Opus — он умнее.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Не смешивай. Каждая задача в своём чате. Попросишь две сразу — обе сделает на 60% качества.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="05-case-process.html"><span class="k">← модуль 05</span><span class="t">Кейс № 1: процесс</span></a>
+      <a class="next" href="07-growth-zones.html"><span class="k">дальше →</span><span class="t">40 зон роста</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 06<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

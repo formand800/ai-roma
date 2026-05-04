@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>40 зон роста · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html" class="is-active"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 07 · 10 минут чтения</span>
+      <h1>40 идей автоматизации,<br><em>отсортированных по эффекту</em>.</h1>
+      <p class="lead">
+        Описание процесса — это не финал, а вход. Дальше Claude перебирает процесс
+        шаг за шагом и выдаёт список зон роста с оценкой эффекта и стоимостью внедрения.
+        Получилось 40 инициатив. Дальше — выбираешь 5 первых ударов.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~10 мин</span>
+        <span class="pill-meta"><span class="k">артефакт</span><a class="file-link md" href="files/план_оптимизации_процесса.md" target="_blank" rel="noopener">план</a></span>
+        <span class="pill-meta"><span class="k">тест</span>4 вопроса</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/07-roadmap-waves.png" alt="Roadmap из трёх волн внедрения">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 07</div>
+        <div class="ph-name">Roadmap по волнам</div>
+        <p class="ph-prompt">Premium light-theme Gantt-style roadmap. Три горизонтальные дорожки: Wave 1 (peach) «Быстрые победы», Wave 2 (lavender) «Средняя», Wave 3 (ink) «Глубокая трансформация». 5 карточек инициатив в каждой.</p>
+        <span class="ph-file">images/07-roadmap-waves.png</span>
+      </div>
+      <span class="badge">3 волны · 40 идей</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head"><span class="e">Содержание</span><a href="index.html">↩ карта</a></div>
+    <div class="toc-group">
+      <p class="toc-group-label">Логика</p>
+      <ul class="toc-list">
+        <li><a href="#flow"><span class="num">01</span><span class="ttl">Логика модуля</span></a></li>
+        <li><a href="#prompt"><span class="num">02</span><span class="ttl">Готовый промпт</span></a></li>
+        <li><a href="#questions"><span class="num">03</span><span class="ttl">4 вопроса от AI</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Результат</p>
+      <ul class="toc-list">
+        <li><a href="#result"><span class="num">04</span><span class="ttl">Топ-5 первой волны</span></a></li>
+        <li><a href="#verify"><span class="num">05</span><span class="ttl">Перепроверка</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Тест</p>
+      <ul class="toc-list">
+        <li><a href="#test"><span class="num">06</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Стратегия</span>
+      <span><b>Файл</b> <a class="file-link md" href="files/план_оптимизации_процесса.md" target="_blank" rel="noopener">план</a></span>
+      <span><b>Версия</b> 2.0</span>
+    </div>
+
+    <h2 id="flow"><span class="num">01</span> Логика модуля</h2>
+    <p>Три простых шага. Каждый опирается на то, что уже сделано в <a class="link" href="04-claude-projects.html">модуле 04</a> и <a class="link" href="05-case-process.html">модуле 05</a>.</p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">Берёшь описание процесса (из модуля 05)</div>
+        <div class="st-text">Оно лежит в проекте как <a class="file-link md" href="files/процесс_работы_Ромы.md" target="_blank" rel="noopener">процесс_работы_Ромы.md</a>. Если ещё нет — сначала пройди кейс из модуля 05.</div>
+      </li>
+      <li>
+        <div class="st-title">Просишь Claude найти зоны роста</div>
+        <div class="st-text">Промпт ниже. Главное — заранее сказать, что ты ценишь и чего избегаешь.</div>
+      </li>
+      <li>
+        <div class="st-title">Получаешь 4 уточняющих вопроса перед генерацией</div>
+        <div class="st-text">«Кто будет внедрять?», «Какой бюджет?», «Какой формат итога?». Без ответов AI генерит 40 идей «вообще». С ответами — под твой ресурс.</div>
+      </li>
+    </ol>
+
+    <h2 id="prompt"><span class="num">02</span> Готовый промпт для поиска зон роста</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Изучи приложенное описание моего бизнес-процесса и найди в нём
+зоны роста за счёт автоматизации и AI.
+
+<span class="h">[ЦЕЛИ]</span>
+— Повысить производительность.
+— Автоматизировать там, где руками — больно или дорого.
+— Снизить ошибки и потери на стыках.
+— Дать мне бóльшую видимость происходящего.
+
+<span class="h">[РЕЖИМ РАБОТЫ]</span>
+1. Сначала перечитай описание, отметь развилки и узкие места.
+2. Перед генерацией — задай мне 4 уточняющих вопроса, которые
+   серьёзно меняют итоговый выбор и рекомендации.
+3. Без них половина идей рискует оказаться нереалистичной.
+
+<span class="h">[ИТОГ]</span>
+Список из 30–50 инициатив, разбитых на волны:
+  — что внедрить первым (быстрый эффект, малый бюджет)
+  — что во вторую волну
+  — что глубокие изменения (требуют разработки)
+
+По каждой инициативе:
+  — что делает
+  — какой эффект (часы / деньги / снижение риска)
+  — что нужно для внедрения
+  — оценка стоимости в месяц</pre>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">главное правило</div>
+      <p><strong>«Не пытайся автоматизировать всё сразу».</strong> Эту строчку Claude буквально написал сам перед генерацией. И это правда: «сложное внедрение дороже, чем неоптимизированный процесс». Стартуй с 5 пунктов первой волны.</p>
+    </div>
+
+    <h2 id="questions"><span class="num">03</span> Какие 4 вопроса AI задал тебе</h2>
+    <p>Эти вопросы почти универсальные. Имеет смысл подготовить ответы заранее.</p>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">№</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">вопрос</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">зачем</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace;">01</td><td style="padding: 10px 12px;">Кто будет внедрять руками?</td><td style="padding: 10px 12px;">Чтобы не предлагать решения, требующие разработчика, если его нет.</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace;">02</td><td style="padding: 10px 12px;">Готов ли нанимать людей?</td><td style="padding: 10px 12px;">Если нет — все идеи только «своими силами + AI».</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace;">03</td><td style="padding: 10px 12px;">Бюджет на инструменты в месяц?</td><td style="padding: 10px 12px;">Чтобы не предлагать дорогие SaaS, если бюджета нет.</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace;">04</td><td style="padding: 10px 12px;">Формат финального документа?</td><td style="padding: 10px 12px;">Excel / Markdown / slide-deck — определяет, как AI оформит итог.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="result"><span class="num">04</span> Что получилось — топ-5 первой волны</h2>
+    <p>40 инициатив, сгруппированных в три волны. Полный список — в файле <a class="file-link md" href="files/план_оптимизации_процесса.md" target="_blank" rel="noopener">план_оптимизации_процесса.md</a> (687 строк).</p>
+
+    <div class="grid grid-3" style="margin-top: 14px;">
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--ink); font-family: 'JetBrains Mono', monospace;">40</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">инициатив всего</div>
+      </div>
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--ink); font-family: 'JetBrains Mono', monospace;">3</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">волны внедрения</div>
+      </div>
+      <div class="glass mint" style="text-align: center;">
+        <div style="font-size: 28px; font-weight: 800; color: var(--ink); font-family: 'JetBrains Mono', monospace;">~10 ч/мес</div>
+        <div style="color: var(--ink-3); font-size: 13px; margin-top: 4px;">экономии на старте</div>
+      </div>
+    </div>
+
+    <h3>Формула приоритезации</h3>
+    <p>Каждой идее AI ставит <span class="term" data-tip="SCORE — числовая оценка идеи по формуле: Эффект×2 + СнижениеЧеловека×1.5 + Скорость×1.5 − Сложность − Поддержка. Чем выше — тем приоритетнее.">SCORE</span> по формуле:</p>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt">SCORE = <span class="h">Эффект×2</span> + СнижениеЧеловека×1.5 + Скорость×1.5
+        − Сложность×1 − Поддержка×1
+
+Диапазон: −10 … +25
+Топ-5 первой волны: SCORE ≥ 14.5, сложность ≤ 2</pre>
+    </div>
+
+    <h3>Топ-5 идей с максимальным SCORE</h3>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">#</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">идея</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">эффект</th>
+            <th style="text-align: right; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">SCORE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace; color: var(--ink-3);">04</td><td style="padding: 10px 12px;">AI-парсер спецификации (PDF → таблица)</td><td style="padding: 10px 12px;">−30…60 мин/тендер</td><td style="padding: 10px 12px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--mint); font-weight: 700;">23.0 ★</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace; color: var(--ink-3);">05</td><td style="padding: 10px 12px;">Извлечение критичных условий из ТЗ</td><td style="padding: 10px 12px;">−20…40 мин/тендер</td><td style="padding: 10px 12px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--mint); font-weight: 700;">18.0 ★</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace; color: var(--ink-3);">14</td><td style="padding: 10px 12px;">Сравнение полученных КП в одну таблицу</td><td style="padding: 10px 12px;">−20…40 мин/тендер</td><td style="padding: 10px 12px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--mint); font-weight: 700;">17.5</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace; color: var(--ink-3);">17</td><td style="padding: 10px 12px;">Алерт при марже ниже порога</td><td style="padding: 10px 12px;">0 сделок «в минус»</td><td style="padding: 10px 12px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--mint); font-weight: 700;">14.5</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px; font-family: 'JetBrains Mono', monospace; color: var(--ink-3);">20</td><td style="padding: 10px 12px;">Чек-лист «всё ли приложено»</td><td style="padding: 10px 12px;">0 отклонений по форме</td><td style="padding: 10px 12px; text-align: right; font-family: 'JetBrains Mono', monospace; color: var(--mint); font-weight: 700;">14.5</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Бюджет стека «всё включено»: 25–35 тыс ₽/мес. Срок внедрения топ-5: 3 недели.</p>
+
+    <h2 id="verify"><span class="num">05</span> Перепроверка перед запуском</h2>
+    <p>Прежде чем брать список из 40 пунктов в работу — стоит запустить второй проход на критику.</p>
+
+    <div class="grid grid-2">
+      <article class="glass lavender">
+        <span class="e">шаг 1</span>
+        <h4>«Перепроверь себя»</h4>
+        <p>В том же чате: «Перепроверь свои предложения. Где они слабые? Что я бы как предприниматель отверг сразу?». AI часто признаётся, где идея слабая.</p>
+      </article>
+      <article class="glass lavender">
+        <span class="e">шаг 2</span>
+        <h4>Вторая нейросеть критикует</h4>
+        <p>Открываешь другой инструмент (ChatGPT-5) — даёшь ему этот же документ с фразой «покритикуй с позиции инвестора». Третий взгляд экономит ошибки.</p>
+      </article>
+    </div>
+
+    <div class="bigquote">
+      <p>Можно ещё попросить другую нейросеть проверить — то есть документ ты сделал, кидаешь в другую нейросеть и говоришь «покритикуй». И она проверяет.</p>
+      <div class="by">Рома · 31:50 · запись от 01.05.2026</div>
+    </div>
+
+    <h2 id="test"><span class="num">06</span> Викторина · что усвоили</h2>
+
+    <div class="final-test" id="ft-07">
+      <span class="ft-tag">Тест · 4 вопроса</span>
+      <p class="ft-title">Проверка · 40 зон роста</p>
+      <p class="ft-desc">Один правильный ответ.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 4</span>
+        <p class="ft-q-text">Что должно быть на входе в этот модуль?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qg1" value="a"><span>Голосовое описание процесса.</span></label>
+          <label><input type="radio" name="qg1" value="b"><span>Готовый файл «описание процесса» из модуля 05 — структурированный документ.</span></label>
+          <label><input type="radio" name="qg1" value="c"><span>Финансовый отчёт компании.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Без структурированного описания AI ищет зоны роста «в среднем». Со структурой — целится в конкретные узкие места.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 4</span>
+        <p class="ft-q-text">Зачем формула SCORE в промпте?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qg2" value="a"><span>Чтобы AI считал стоимость в рублях.</span></label>
+          <label><input type="radio" name="qg2" value="b"><span>Чтобы у каждой идеи был ID для CRM.</span></label>
+          <label><input type="radio" name="qg2" value="c"><span>Чтобы 40 идей автоматически отсортировались по объективным критериям.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Без формулы 40 идей — это «брейншторм». С формулой — план: топ-5 закрывает ~80% результата.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 3 / 4</span>
+        <p class="ft-q-text">Сколько идей из 40 брать в работу первыми?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qg3" value="a"><span>Топ-5 первой волны (SCORE ≥ 14.5, сложность ≤ 2). Внедряем за 3 недели.</span></label>
+          <label><input type="radio" name="qg3" value="b"><span>Все 40 параллельно — экономим время.</span></label>
+          <label><input type="radio" name="qg3" value="c"><span>Только одну, самую любимую.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> 40 параллельно — никогда не докатишь. 1 — медленно. 5 — оптимально: ~80% результата за 3 недели работы.</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 4 / 4</span>
+        <p class="ft-q-text">Что делать перед запуском плана в работу?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qg4" value="a"><span>Сразу всё внедрять — каждый день стоит денег.</span></label>
+          <label><input type="radio" name="qg4" value="b"><span>Прогнать через критику: «перепроверь себя» + другая нейросеть с «покритикуй».</span></label>
+          <label><input type="radio" name="qg4" value="c"><span>Согласовать с юристом.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Двойная проверка экономит от ошибочных вложений. Третий взгляд (другая нейросеть) — особенно ценный.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="06-case-excel.html"><span class="k">← модуль 06</span><span class="t">Кейс № 2: Excel</span></a>
+      <a class="next" href="08-checklists.html"><span class="k">дальше →</span><span class="t">Шаблоны и чек-листы</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 07<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зачем это сейчас · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html" class="is-active"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 01 · 5 минут чтения</span>
+      <h1>Зачем сейчас и почему<br><em>«потом» уже не работает</em>.</h1>
+      <p class="lead">
+        Ром, до того как лезть в Claude — короткий вводный. Три тезиса, которые объясняют,
+        почему AI это не «новый Excel», который можно выучить через год.
+        После этого модуля будет понятно, ради чего тратить время на остальные.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~5 мин</span>
+        <span class="pill-meta"><span class="k">сложность</span>низкая</span>
+        <span class="pill-meta"><span class="k">викторина</span>3 вопроса в конце</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/01-context-cloud.png" alt="Контекст втекает в облако понимания: фигура помощника и папка с надписью «контекст»">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 01</div>
+        <div class="ph-name">Метафора «AI без контекста — пустое облако»</div>
+        <p class="ph-prompt">Premium liquid-glass illustration. Фигура помощника, папка с надписью «контекст», над которой стеклянное облако заполняется искрами понимания. Кремовый фон, мягкий свет, перламутровые отблески.</p>
+        <span class="ph-file">images/01-context-cloud.png</span>
+      </div>
+      <span class="badge">Без контекста — пусто</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head">
+      <span class="e">Содержание</span>
+      <a href="index.html">↩ карта</a>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Тезисы</p>
+      <ul class="toc-list">
+        <li><a href="#t1"><span class="num">01</span><span class="ttl">Это не разовое</span></a></li>
+        <li><a href="#t2"><span class="num">02</span><span class="ttl">Конкуренты уже это</span></a></li>
+        <li><a href="#t3"><span class="num">03</span><span class="ttl">Учиться не больно</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Главное</p>
+      <ul class="toc-list">
+        <li><a href="#analogy"><span class="num">04</span><span class="ttl">Главная аналогия</span></a></li>
+        <li><a href="#roles"><span class="num">05</span><span class="ttl">Четыре роли AI</span></a></li>
+        <li><a href="#test"><span class="num">06</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Foundation</span>
+      <span><b>Версия</b> 2.0</span>
+      <span><b>Дальше</b> <a class="link" href="02-prompt.html">Промпт</a></span>
+    </div>
+
+    <h2 id="t1"><span class="num">01</span> Тезис 1 · это не разовое</h2>
+    <p>
+      С Excel понятно: выучил макросы — закрыл тему. С нейросетями такое не работает.
+      Новые возможности появляются <strong>буквально каждую неделю</strong>: новые модели,
+      новые приёмы, новые инструменты. Если не пользоваться три месяца — отстаёшь не
+      на один шаг, а на класс задач.
+    </p>
+    <p>
+      Это похоже на то, как раньше работала смена платформ: те, кто перешёл на iPhone
+      в 2008-м, к 2012-му уже жили в другом мире, чем те, кто остался на кнопочных.
+      AI сейчас в той же фазе.
+    </p>
+
+    <h2 id="t2"><span class="num">02</span> Тезис 2 · конкуренты уже это делают</h2>
+    <p>
+      Не «через год начнут», а уже сейчас. Если твой сегмент — закупки, тендеры, B2B
+      продажи — там кто-то уже выгружает поставщиков парсером, а
+      <span class="term" data-tip="ТЗ — техническое задание. Документ с описанием того, что нужно сделать.">ТЗ</span>
+      пишет нейросетью за 10 минут вместо часа. Не делать этого = терять часы каждую
+      неделю на ручную работу, которую конкурент уже автоматизировал.
+    </p>
+    <p>
+      Спойлер: к концу нашего пайплайна у тебя будет инструмент, который парсит
+      <span class="term" data-tip="Спецификация — документ от заказчика с перечнем оборудования, его характеристиками и количеством. Обычно PDF.">спецификации</span>
+      за 30 секунд (раньше уходил час). Это в среднем минус ~5 часов в неделю.
+    </p>
+
+    <h2 id="t3"><span class="num">03</span> Тезис 3 · учиться не больно</h2>
+    <p>
+      Это не «надо стать программистом». Это ближе к «надо научиться работать с очень
+      умным сотрудником, который всё знает, но требует, чтобы ты нормально объяснял».
+      Никаких командных строк, кода,
+      <span class="term" data-tip="API — программный интерфейс для общения между приложениями. Тебе как пользователю Claude или ChatGPT с API работать не нужно.">API</span>.
+    </p>
+    <p>
+      Главный навык — формулировать задачу. Это уже умеет каждый, кто хоть раз
+      объяснял что-то подрядчику. Просто здесь подрядчик — программа, и она не устаёт,
+      не болеет, и работает 24/7.
+    </p>
+
+    <h2 id="analogy"><span class="num">04</span> Главная аналогия курса</h2>
+    <p>Эту фразу запомни — на ней построены все следующие модули.</p>
+
+    <div class="aside lavender">
+      <div class="lbl">в одну строку</div>
+      <p><strong>Нейросеть — это очень умный сотрудник, без памяти и без контекста.</strong></p>
+      <p>Он всё знает (мир, языки, форматы документов). Но не помнит, кто ты и что у тебя
+      за бизнес. Если ты нормально объясняешь — выдаёт работу уровня сениора.
+      Если объясняешь плохо — догадывается. Догадывается умно, но <em>не туда</em>.</p>
+      <p>Дальше весь справочник — про то, как объяснять «нормально».</p>
+    </div>
+
+    <h2 id="roles"><span class="num">05</span> Четыре роли AI</h2>
+    <p>Самая частая ошибка — воспринимать AI только как «исполнителя». У него много ролей:</p>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">роль 01</span>
+        <h4>Исполнитель</h4>
+        <p>«Сделай ТЗ», «напиши договор», «оформи в Excel». Большинство повседневных задач.</p>
+      </article>
+      <article class="glass lavender">
+        <span class="e">роль 02</span>
+        <h4>Учитель</h4>
+        <p>«Я делаю вот так — это эффективно? Как улучшить?». Хорошо работает с голосовым описанием.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">роль 03</span>
+        <h4>Критик</h4>
+        <p>Сделал документ → отдал другой нейросети с фразой «покритикуй». Ловит свои же ошибки.</p>
+      </article>
+      <article class="glass">
+        <span class="e">роль 04</span>
+        <h4>Аналитик</h4>
+        <p>«Изучи мой процесс — найди зоны роста». Уровень, к которому приходим в <a class="link" href="07-growth-zones.html">модуле 07</a>.</p>
+      </article>
+    </div>
+
+    <h2 id="test"><span class="num">06</span> Викторина · что усвоили</h2>
+    <p>Три коротких вопроса. После «Проверить» — оценка и пояснение по каждому.</p>
+
+    <div class="final-test" id="ft-01">
+      <span class="ft-tag">Тест · 3 вопроса</span>
+      <p class="ft-title">Проверка · Зачем это сейчас</p>
+      <p class="ft-desc">Один правильный ответ на вопрос.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 3</span>
+        <p class="ft-q-text">Чем работа с AI отличается от изучения Excel?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qa1" value="a"><span>Ничем — это просто новый инструмент.</span></label>
+          <label><input type="radio" name="qa1" value="b"><span>AI меняется постоянно — раз выучил и забыл не получится.</span></label>
+          <label><input type="radio" name="qa1" value="c"><span>AI требует знания программирования.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Excel выучил один раз — всё. AI каждую неделю обновляется. Без регулярной практики отстаёшь не на шаг, а на класс задач.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 3</span>
+        <p class="ft-q-text">Как лучше всего описать AI одной фразой?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qa2" value="a"><span>Магический инструмент, который сам всё делает.</span></label>
+          <label><input type="radio" name="qa2" value="b"><span>База данных с продвинутым поиском.</span></label>
+          <label><input type="radio" name="qa2" value="c"><span>Очень умный сотрудник без памяти и без контекста.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Это главная аналогия всего курса. AI всё знает, но не знает тебя. Объясняешь нормально — работает как сениор. Плохо — догадывается, обычно не туда.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 3 / 3</span>
+        <p class="ft-q-text">Сколько ролей у AI в работе?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qa3" value="a"><span>Минимум 4: исполнитель, учитель, критик, аналитик.</span></label>
+          <label><input type="radio" name="qa3" value="b"><span>Только одна — выполнить задание.</span></label>
+          <label><input type="radio" name="qa3" value="c"><span>Две: писать тексты и считать таблицы.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> Самая частая ошибка — сводить AI к «исполнителю». Он может быть учителем, критиком, аналитиком.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="bigquote">
+      <p>Если ты не будешь применять — твои конкуренты уже это делают и дальше будут делать только больше. Это не та тема, которую можно «потом подучить».</p>
+      <div class="by">Дима · 02:30 · запись от 01.05.2026</div>
+    </div>
+
+    <div class="pager">
+      <a href="index.html"><span class="k">← к карте</span><span class="t">Все статьи справочника</span></a>
+      <a class="next" href="02-prompt.html"><span class="k">дальше →</span><span class="t">Анатомия промпта</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 01<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

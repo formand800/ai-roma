@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карта инструментов · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html" class="is-active"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 03 · 7 минут чтения</span>
+      <h1>ChatGPT, Claude, Perplexity —<br><em>кого использовать когда</em>.</h1>
+      <p class="lead">
+        Ром, у каждого инструмента — своя «весовая категория». Если использовать
+        тяжёлую модель там, где хватает лёгкой — сожжёшь
+        <span class="term" data-tip="Лимит — ограничение, сколько ты можешь спросить AI за день/месяц на бесплатном или платном тарифе.">лимиты</span>
+        и будешь долго ждать. Если лёгкую там, где нужна тяжёлая — получишь халтуру.
+        Вот рабочая раскладка.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~7 мин</span>
+        <span class="pill-meta"><span class="k">сложность</span>низкая</span>
+        <span class="pill-meta"><span class="k">тест</span>5 вопросов</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/03-tools-map.png" alt="Три стеклянные карточки на поверхности: ChatGPT (болталка), Perplexity (поисковик), Claude (мозг)">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 03</div>
+        <div class="ph-name">Карта инструментов в одном взгляде</div>
+        <p class="ph-prompt">Premium liquid-glass illustration. Три стеклянные карточки в ряд: ChatGPT (с пузырями речи, peach accent), Perplexity (с глобусом и лупой, lavender), Claude (с папкой и сетью узлов, mint). Снизу — индикаторы 40/20/40.</p>
+        <span class="ph-file">images/03-tools-map.png</span>
+      </div>
+      <span class="badge">Болталка · Поисковик · Мозг</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head"><span class="e">Содержание</span><a href="index.html">↩ карта</a></div>
+    <div class="toc-group">
+      <p class="toc-group-label">Карта</p>
+      <ul class="toc-list">
+        <li><a href="#map"><span class="num">01</span><span class="ttl">Три категории</span></a></li>
+        <li><a href="#claude-models"><span class="num">02</span><span class="ttl">Семейство Claude</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Применение</p>
+      <ul class="toc-list">
+        <li><a href="#matrix"><span class="num">03</span><span class="ttl">Матрица «задача → инструмент»</span></a></li>
+        <li><a href="#perplexity"><span class="num">04</span><span class="ttl">Perplexity отдельно</span></a></li>
+        <li><a href="#stack"><span class="num">05</span><span class="ttl">Мой стек</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Тест</p>
+      <ul class="toc-list">
+        <li><a href="#test"><span class="num">06</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Foundation</span>
+      <span><b>Версия</b> 2.0</span>
+      <span><b>Связано</b> <a class="link" href="04-claude-projects.html">Проекты в Claude</a></span>
+    </div>
+
+    <h2 id="map"><span class="num">01</span> Три категории — три инструмента</h2>
+    <p>Каждый закрывает свой класс задач. Не «лучшая нейросеть в мире», а правильный выбор под задачу.</p>
+
+    <div class="grid grid-3">
+      <article class="glass peach">
+        <span class="e">~40% задач</span>
+        <h4>ChatGPT — болталка</h4>
+        <p>Быстрые ответы, генерация картинок, помощь по ходу. Большие лимиты на бесплатном. Сложные документы — слабо.</p>
+        <p style="font-size: 12.5px; color: var(--ink-3); margin-top: 6px;"><em>Аналогия: Алиса, только умнее.</em></p>
+      </article>
+      <article class="glass lavender">
+        <span class="e">~20% задач</span>
+        <h4>Perplexity — поисковик</h4>
+        <p>Реально ходит в интернет. Проверяет до 100 источников. Свежие данные, конкуренты, исследования.</p>
+        <p style="font-size: 12.5px; color: var(--ink-3); margin-top: 6px;"><em>Аналогия: Google в несколько раз мощнее.</em></p>
+      </article>
+      <article class="glass mint">
+        <span class="e">~40% задач</span>
+        <h4>Claude — мозг</h4>
+        <p>Продумывает задачу, аккуратно делает документы, помнит проекты. Меньше
+        <span class="term" data-tip="Галлюцинация — когда AI уверенно выдаёт неправду. Лечится правилом «не выдумывай факты, пиши UNCERTAIN».">галлюцинаций</span>,
+        чем у ChatGPT. Главный рабочий инструмент.</p>
+        <p style="font-size: 12.5px; color: var(--ink-3); margin-top: 6px;"><em>Аналогия: сениор-сотрудник в чате.</em></p>
+      </article>
+    </div>
+
+    <h2 id="claude-models"><span class="num">02</span> Внутри Claude — три модели</h2>
+    <p>
+      <span class="term" data-tip="Модель — конкретная версия AI. У Claude три: Haiku (лёгкая), Sonnet (средняя), Opus (тяжёлая). Чем тяжелее — тем умнее, но дороже и медленнее.">Haiku</span>
+      → <span class="term" data-tip="Sonnet — средняя модель Claude. Рабочая лошадка для большинства задач.">Sonnet</span>
+      → <span class="term" data-tip="Opus — самая глубокая модель Claude. Долго думает, дороже. Для серьёзных задач.">Opus</span>.
+      Это про деньги и скорость, не про качество в вакууме.
+    </p>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">модель</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">когда брать</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">скорость</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Haiku</b><br><span style="color: var(--ink-3); font-size: 12px;">самая лёгкая</span></td><td style="padding: 10px 12px;">Простые задачи: отсортировать, перефразировать, попробовать формулировку.</td><td style="padding: 10px 12px; color: var(--mint); font-weight: 700;">очень быстрая</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Sonnet</b><br><span style="color: var(--ink-3); font-size: 12px;">рабочая</span></td><td style="padding: 10px 12px;">Большинство задач: документы, инструкции, описание процессов. По умолчанию.</td><td style="padding: 10px 12px;">средняя</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;"><b>Opus</b><br><span style="color: var(--ink-3); font-size: 12px;">самая глубокая</span></td><td style="padding: 10px 12px;">Сложный анализ, поиск противоречий, написание парсера, ТЗ для разработчика.</td><td style="padding: 10px 12px; color: var(--peach); font-weight: 700;">медленнее</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">не делай так</div>
+      <p><strong>Не используй всегда самую сложную модель.</strong> Это не «лучшая по умолчанию». Это «лучшая для глубоких задач». Простую переписку Opus сделает за то же время, но сожжёт твой лимит.</p>
+    </div>
+
+    <h2 id="matrix"><span class="num">03</span> Матрица «задача → инструмент»</h2>
+    <p>В 90% случаев ответ очевиден. Если непонятно — посмотри сюда.</p>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13.5px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+        <thead style="background: rgba(253,250,243,.7);">
+          <tr>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">задача</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">инструмент</th>
+            <th style="text-align: left; padding: 10px 12px; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3);">почему</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Быстрый вопрос «как сделать X»</td><td style="padding: 10px 12px;"><b>ChatGPT</b></td><td style="padding: 10px 12px;">Дёшево, быстро, лимиты огромные</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Сделать Excel-шаблон</td><td style="padding: 10px 12px;"><b>Claude Sonnet</b></td><td style="padding: 10px 12px;">Аккуратно работает с формулами</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Найти всех конкурентов</td><td style="padding: 10px 12px;"><b>Perplexity</b></td><td style="padding: 10px 12px;">Реально ходит в интернет</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Описать сложный процесс</td><td style="padding: 10px 12px;"><b>Claude Sonnet</b></td><td style="padding: 10px 12px;">Меньше промахов, лучше структура</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Глубокий поиск зон роста</td><td style="padding: 10px 12px;"><b>Claude Opus</b></td><td style="padding: 10px 12px;">Думает дольше, ловит противоречия</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Сгенерировать картинку</td><td style="padding: 10px 12px;"><b>ChatGPT</b></td><td style="padding: 10px 12px;">Встроенный генератор картинок</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Расшифровать голосовое</td><td style="padding: 10px 12px;"><b>Telegram-бот / ChatGPT</b></td><td style="padding: 10px 12px;">Бесплатно и быстро</td></tr>
+          <tr style="border-top: 1px solid var(--line);"><td style="padding: 10px 12px;">Проверить чужой документ</td><td style="padding: 10px 12px;"><b>Любой другой</b></td><td style="padding: 10px 12px;">«Вторая» нейросеть ловит ошибки первой</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="perplexity"><span class="num">04</span> Perplexity отдельно — почему маст-хэв</h2>
+    <p>
+      Отличается от ChatGPT тем, что реально ходит в интернет — даже на бесплатной версии.
+      Для ресёрча, конкурентов и свежих данных это меняет всё.
+    </p>
+
+    <div class="bigquote">
+      <p>
+        Говоришь: «Вот мой сайт, я занимаюсь вот этим. Найди всех моих конкурентов,
+        изучи их преимущества, мои недостатки и сделай рекомендации».
+        Через 3 минуты у тебя готов отчёт по 100 сайтам.
+      </p>
+      <div class="by">Дима · 28:40 · запись от 01.05.2026</div>
+    </div>
+
+    <h3>Готовый промпт для конкурентного анализа</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span> Проведи анализ конкурентов.
+<span class="h">[КОНТЕКСТ]</span> Я <span class="v">{ниша}</span>, мой сайт: <span class="v">{url}</span>.
+<span class="h">[НАЙТИ]</span> Топ-15 конкурентов в моей географии.
+<span class="h">[РАЗОБРАТЬ ПО КАЖДОМУ]</span>
+  - что у них есть лучше, чем у меня
+  - где у меня преимущество
+  - что они делают, чего не делаю я
+<span class="h">[ИТОГ]</span> Таблица + 5 рекомендаций «что делать первым».</pre>
+    </div>
+
+    <h2 id="stack"><span class="num">05</span> Мой рабочий стек (Дима)</h2>
+    <p>Личный набор. Без перегруза.</p>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">каждый день</span>
+        <h4>Claude Sonnet</h4>
+        <p>Документы, инструкции, описание процессов. Главный рабочий чат.</p>
+      </article>
+      <article class="glass lavender">
+        <span class="e">под руку</span>
+        <h4>ChatGPT-5</h4>
+        <p>Болтать, проверять формулировки, генерить промпты, делать картинки.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">когда нужен интернет</span>
+        <h4>Perplexity</h4>
+        <p>Конкуренты, тренды, свежие данные, исследования.</p>
+      </article>
+      <article class="glass">
+        <span class="e">когда задача сложная</span>
+        <h4>Claude Opus</h4>
+        <p>Поиск зон роста, ТЗ для парсера, разбор противоречий.</p>
+      </article>
+    </div>
+
+    <h2 id="test"><span class="num">06</span> Викторина · что усвоили</h2>
+
+    <div class="final-test" id="ft-03">
+      <span class="ft-tag">Тест · 5 вопросов</span>
+      <p class="ft-title">Проверка · Карта инструментов</p>
+      <p class="ft-desc">Один правильный ответ на вопрос.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 5</span>
+        <p class="ft-q-text">Тебе нужно найти всех конкурентов в твоей нише по интернету. Что использовать?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qc1" value="a"><span>ChatGPT — он быстрее всех.</span></label>
+          <label><input type="radio" name="qc1" value="b"><span>Perplexity — он реально ходит в интернет.</span></label>
+          <label><input type="radio" name="qc1" value="c"><span>Claude Opus — он самый умный.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Бесплатный ChatGPT в интернет не ходит. Claude — тоже. Perplexity делает это даже на free-тарифе и проверяет до 100 источников.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 5</span>
+        <p class="ft-q-text">Какая модель Claude — рабочая по умолчанию для большинства задач?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qc2" value="a"><span>Haiku — она быстрая.</span></label>
+          <label><input type="radio" name="qc2" value="b"><span>Opus — она самая умная, всегда лучше.</span></label>
+          <label><input type="radio" name="qc2" value="c"><span>Sonnet — оптимально по цене и качеству.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Sonnet — золотая середина. Haiku не дотянет на сложном. Opus сжигает лимит на простом. Sonnet справится почти со всем.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 3 / 5</span>
+        <p class="ft-q-text">Зачем нужна Haiku, если есть Opus?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qc3" value="a"><span>Чтобы не сжигать лимит на простых задачах — она быстрая и дешёвая.</span></label>
+          <label><input type="radio" name="qc3" value="b"><span>Haiku не нужна, всегда стоит брать самую умную модель.</span></label>
+          <label><input type="radio" name="qc3" value="c"><span>Haiku работает только с японским языком.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> На простой переписке Opus и Haiku сделают одно и то же, но Haiku — за пару секунд и почти не «съест» твой дневной лимит. Подбирай модель под вес задачи.</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 4 / 5</span>
+        <p class="ft-q-text">Тебе нужно сгенерировать картинку. Что использовать?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qc4" value="a"><span>Claude — у него лучшая графика.</span></label>
+          <label><input type="radio" name="qc4" value="b"><span>ChatGPT — у него встроенный генератор картинок.</span></label>
+          <label><input type="radio" name="qc4" value="c"><span>Perplexity — там есть поиск изображений.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Из тройки только ChatGPT умеет генерить картинки нативно. Perplexity ищет существующие. Claude картинки не генерит.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 5 / 5</span>
+        <p class="ft-q-text">Сделал документ в Claude. Хочешь, чтобы кто-то его покритиковал. Что лучше?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qc5" value="a"><span>Тот же чат с Claude — он сам себя проверит.</span></label>
+          <label><input type="radio" name="qc5" value="b"><span>Не нужно — раз AI сделал, значит правильно.</span></label>
+          <label><input type="radio" name="qc5" value="c"><span>Скопировать в ChatGPT и попросить «покритикуй». Другая модель ловит свои ошибки лучше, чем своя.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> Нейросеть склонна «защищать» своё решение. Другая модель смотрит свежим взглядом. Это бесплатный second opinion.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="02-prompt.html"><span class="k">← модуль 02</span><span class="t">Анатомия промпта</span></a>
+      <a class="next" href="04-claude-projects.html"><span class="k">дальше →</span><span class="t">Проекты в Claude</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 03<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

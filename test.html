@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тестирование · Аккредитация · AI-справочник Роме</title>
+<meta name="description" content="Финальный тест по всему справочнику. 30 вопросов. Аккредитация AI-оператора от Дмитрия Формана.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html" class="is-active">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Финальное тестирование · 30 вопросов · ~15 минут</span>
+      <h1>Аккредитация <em>AI-оператора</em>.<br>Один тест — одна оценка.</h1>
+      <p class="lead">
+        Все вопросы из 8 модулей и сквозного кейса в одном месте. Отвечай не торопясь, не подсматривай — задача
+        не «сдать», а понять, что прочно осело, а где надо вернуться. После прохождения — сертификат с уровнем:
+        <b>Senior</b>, <b>Middle</b>, <b>Junior</b> или <b>Trainee</b>.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">вопросов</span>30</span>
+        <span class="pill-meta"><span class="k">секций</span>8 (по модулям)</span>
+        <span class="pill-meta"><span class="k">время</span>~15 мин</span>
+        <span class="pill-meta"><span class="k">аккредитует</span>Дмитрий Форман</span>
+      </div>
+      <div class="note-roma">
+        Ошибся — не страшно. После «Получить аккредитацию» рядом с каждой ошибкой будет ссылка на нужный модуль —
+        перечитал, вернулся, перепрошёл. Тест можно сбрасывать сколько угодно раз.
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap" style="max-width: 880px;">
+
+    <div class="final-test" id="big-test">
+
+      <span class="ft-tag">Аккредитация · 30 вопросов</span>
+      <p class="ft-title">Тест по всему справочнику</p>
+      <p class="ft-desc">У каждого вопроса один правильный ответ. После проверки видно, что усвоилось, а где стоит вернуться к материалу.</p>
+
+      <div class="ft-name">
+        <label for="cert-name">Имя на сертификате</label>
+        <input id="cert-name" type="text" placeholder="Например: Роман" autocomplete="off" maxlength="40">
+      </div>
+
+      <div class="ft-progress">
+        <span><span class="pn" data-progress-num>0</span> / 30</span>
+        <span class="pbar"><div data-progress-bar></div></span>
+        <span data-progress-pct>0%</span>
+      </div>
+
+      <!-- ============================================================
+           Модуль 01 · Зачем сейчас (3 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="01" data-module-href="01-why-now.html" data-module-title="01 · Зачем сейчас">
+        <div class="ft-group-head">
+          <span class="ft-group-num">01</span>
+          <span class="ft-group-title">Зачем сейчас</span>
+          <span class="ft-group-count">3 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 1 / 30</span>
+          <p class="ft-q-text">Чем работа с AI отличается от изучения Excel?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q1" value="a"><span>Ничем — это просто новый инструмент.</span></label>
+            <label><input type="radio" name="q1" value="b"><span>AI меняется постоянно — раз выучил и забыл не получится.</span></label>
+            <label><input type="radio" name="q1" value="c"><span>AI требует знания программирования.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Excel выучил один раз и пользуешься годами. AI обновляется каждые недели — приёмы устаревают, появляются новые. Поэтому это не «инструмент», а постоянный навык.</div>
+          <div class="ft-hint">Перечитай → <a href="01-why-now.html">Модуль 01 · Зачем сейчас</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 2 / 30</span>
+          <p class="ft-q-text">Как лучше всего описать AI одной фразой?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q2" value="a"><span>Магический инструмент, который сам всё делает.</span></label>
+            <label><input type="radio" name="q2" value="b"><span>База данных с продвинутым поиском.</span></label>
+            <label><input type="radio" name="q2" value="c"><span>Очень умный сотрудник без памяти и без контекста.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> AI знает почти всё, но ничего не знает про тебя. Объяснишь нормально — работает как сениор-консультант. Не объяснишь — отвечает абстракцией.</div>
+          <div class="ft-hint">Перечитай → <a href="01-why-now.html">Модуль 01 · Зачем сейчас</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 3 / 30</span>
+          <p class="ft-q-text">Сколько ролей у AI в работе?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q3" value="a"><span>Минимум 4: исполнитель, учитель, критик, аналитик.</span></label>
+            <label><input type="radio" name="q3" value="b"><span>Только одна — выполнить задание.</span></label>
+            <label><input type="radio" name="q3" value="c"><span>Две: писать тексты и считать таблицы.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Один и тот же Claude может: сделать документ (исполнитель), объяснить непонятное (учитель), покритиковать твою идею (критик), посчитать SCORE и отсортировать (аналитик). Лимит — твои промпты.</div>
+          <div class="ft-hint">Перечитай → <a href="01-why-now.html">Модуль 01 · Зачем сейчас</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 02 · Промпт: 5 блоков (4 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="02" data-module-href="02-prompt.html" data-module-title="02 · Промпт: 5 блоков">
+        <div class="ft-group-head">
+          <span class="ft-group-num">02</span>
+          <span class="ft-group-title">Промпт: 5 блоков</span>
+          <span class="ft-group-count">4 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 4 / 30</span>
+          <p class="ft-q-text">Сколько блоков в рабочем промпте?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q4" value="a"><span>3 — кто я, что хочу, формат.</span></label>
+            <label><input type="radio" name="q4" value="b"><span>5 — кто я, задача, не нужно, формат, контекст.</span></label>
+            <label><input type="radio" name="q4" value="c"><span>7 — чем больше, тем лучше.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Пять блоков — рабочий минимум: <code class="inline">[КТО Я]</code>, <code class="inline">[ЗАДАЧА]</code>, <code class="inline">[НЕ НУЖНО]</code>, <code class="inline">[ФОРМАТ]</code>, <code class="inline">[КОНТЕКСТ]</code>. Меньше — AI догадывается. Больше — лишний шум.</div>
+          <div class="ft-hint">Перечитай → <a href="02-prompt.html">Модуль 02 · Промпт</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 5 / 30</span>
+          <p class="ft-q-text">Какой блок в промпте самый важный?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q5" value="a"><span>Задача — без неё AI вообще не поймёт что делать.</span></label>
+            <label><input type="radio" name="q5" value="b"><span>Формат — иначе результат не подходит для работы.</span></label>
+            <label><input type="radio" name="q5" value="c"><span>Контекст — без него AI работает «вслепую» для среднего бизнеса.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Задача и формат — обязательные минимумы. Но именно контекст превращает «общий совет» в «решение под мою ситуацию». Без него AI отвечает универсалиями.</div>
+          <div class="ft-hint">Перечитай → <a href="02-prompt.html">Модуль 02 · Промпт</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 6 / 30</span>
+          <p class="ft-q-text">Главный лайфхак этого модуля?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q6" value="a"><span>Писать промпт максимально длинно.</span></label>
+            <label><input type="radio" name="q6" value="b"><span>Не писать промпт самому — попросить AI его написать голосом.</span></label>
+            <label><input type="radio" name="q6" value="c"><span>Использовать только модель Opus.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Самый сильный приём всего справочника: «Напиши мне промпт для другой нейросети, который сделает X. Вот мои вводные…». AI знает структуру и ничего не упускает.</div>
+          <div class="ft-hint">Перечитай → <a href="02-prompt.html">Модуль 02 · Промпт</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 7 / 30</span>
+          <p class="ft-q-text">Зачем строка «сначала задай 5 уточняющих вопросов»?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q7" value="a"><span>Чтобы AI не выдавал документ-предположение, а сам ловил дыры в логике.</span></label>
+            <label><input type="radio" name="q7" value="b"><span>Чтобы продлить разговор и AI лучше «прогрелся».</span></label>
+            <label><input type="radio" name="q7" value="c"><span>Это техническое требование Anthropic.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Эта строка экономит ~80% доработки. Превращает разовый запрос в диалог: AI спрашивает то, что реально меняет результат.</div>
+          <div class="ft-hint">Перечитай → <a href="02-prompt.html">Модуль 02 · Промпт</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 03 · Инструменты (4 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="03" data-module-href="03-tools.html" data-module-title="03 · ChatGPT vs Claude vs Perplexity">
+        <div class="ft-group-head">
+          <span class="ft-group-num">03</span>
+          <span class="ft-group-title">ChatGPT vs Claude vs Perplexity</span>
+          <span class="ft-group-count">4 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 8 / 30</span>
+          <p class="ft-q-text">Тебе нужно найти всех конкурентов в твоей нише по интернету. Что использовать?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q8" value="a"><span>ChatGPT — он быстрее всех.</span></label>
+            <label><input type="radio" name="q8" value="b"><span>Perplexity — он реально ходит в интернет.</span></label>
+            <label><input type="radio" name="q8" value="c"><span>Claude Opus — он самый умный.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Perplexity — это «AI-поисковик»: ищет в реальном интернете и даёт ссылки на источники. Claude и ChatGPT отвечают на основе обучения, без свежих данных.</div>
+          <div class="ft-hint">Перечитай → <a href="03-tools.html">Модуль 03 · Инструменты</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 9 / 30</span>
+          <p class="ft-q-text">Какая модель Claude — рабочая по умолчанию для большинства задач?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q9" value="a"><span>Haiku — она быстрая.</span></label>
+            <label><input type="radio" name="q9" value="b"><span>Opus — она самая умная, всегда лучше.</span></label>
+            <label><input type="radio" name="q9" value="c"><span>Sonnet — оптимально по цене и качеству.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Sonnet — рабочая лошадка: 90% задач закрывает на отлично, не сжигает лимит. Opus подключай для размышлений и стратегии. Haiku — для массовых простых операций.</div>
+          <div class="ft-hint">Перечитай → <a href="03-tools.html">Модуль 03 · Инструменты</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 10 / 30</span>
+          <p class="ft-q-text">Зачем нужна Haiku, если есть Opus?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q10" value="a"><span>Чтобы не сжигать лимит на простых задачах — она быстрая и дешёвая.</span></label>
+            <label><input type="radio" name="q10" value="b"><span>Haiku не нужна, всегда стоит брать самую умную модель.</span></label>
+            <label><input type="radio" name="q10" value="c"><span>Haiku работает только с японским языком.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Это про деньги и время. Прогон 1000 SKU через Opus стоит дорого и медленно. Haiku — в 10 раз быстрее и дешевле, для повторяющихся операций — идеально.</div>
+          <div class="ft-hint">Перечитай → <a href="03-tools.html">Модуль 03 · Инструменты</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 11 / 30</span>
+          <p class="ft-q-text">Сделал документ в Claude. Хочешь, чтобы кто-то его покритиковал. Что лучше?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q11" value="a"><span>Тот же чат с Claude — он сам себя проверит.</span></label>
+            <label><input type="radio" name="q11" value="b"><span>Не нужно — раз AI сделал, значит правильно.</span></label>
+            <label><input type="radio" name="q11" value="c"><span>Скопировать в ChatGPT и попросить «покритикуй». Другая модель ловит свои ошибки лучше.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Каждая модель имеет свои «слепые пятна». Сильнее всего проверяет другая модель: то, что Claude пропустил, ChatGPT часто увидит — и наоборот.</div>
+          <div class="ft-hint">Перечитай → <a href="03-tools.html">Модуль 03 · Инструменты</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 04 · Проекты в Claude (4 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="04" data-module-href="04-claude-projects.html" data-module-title="04 · Проекты в Claude">
+        <div class="ft-group-head">
+          <span class="ft-group-num">04</span>
+          <span class="ft-group-title">Проекты в Claude</span>
+          <span class="ft-group-count">4 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 12 / 30</span>
+          <p class="ft-q-text">Зачем создавать Project, а не работать в обычных чатах?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q12" value="a"><span>Чтобы в чате было больше места для текста.</span></label>
+            <label><input type="radio" name="q12" value="b"><span>Чтобы каждый новый чат стартовал с понимания контекста, а не с нуля.</span></label>
+            <label><input type="radio" name="q12" value="c"><span>Это технически быстрее работает.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Project — это «папка с инструкцией и файлами». Каждый чат внутри неё начинает с CLAUDE.md и видит все приложенные файлы. Не надо каждый раз заново всё объяснять.</div>
+          <div class="ft-hint">Перечитай → <a href="04-claude-projects.html">Модуль 04 · Проекты в Claude</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 13 / 30</span>
+          <p class="ft-q-text">Из чего состоит Project?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q13" value="a"><span>Только из истории чатов.</span></label>
+            <label><input type="radio" name="q13" value="b"><span>Только из инструкции CLAUDE.md.</span></label>
+            <label><input type="radio" name="q13" value="c"><span>Из инструкции, файлов и истории чатов — всё связано общим контекстом.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Три слоя: системная инструкция (CLAUDE.md), файлы (Excel, регламенты, расшифровки), история всех чатов. Всё это автоматически подгружается в каждое новое сообщение.</div>
+          <div class="ft-hint">Перечитай → <a href="04-claude-projects.html">Модуль 04 · Проекты в Claude</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 14 / 30</span>
+          <p class="ft-q-text">Как лучше всего «загрузить» в проект описание твоего бизнеса?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q14" value="a"><span>Напечатать всё в виде структурированного документа.</span></label>
+            <label><input type="radio" name="q14" value="b"><span>Записать голосовое 3–5 минут → расшифровка → файл в проект.</span></label>
+            <label><input type="radio" name="q14" value="c"><span>Загрузить аудиофайл .m4a напрямую — Claude разберётся.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Голосом ты выкладываешь контекст быстрее и подробнее, чем когда печатаешь. Расшифровка не идеальна — но Claude в следующем шаге легко её причешет.</div>
+          <div class="ft-hint">Перечитай → <a href="04-claude-projects.html">Модуль 04 · Проекты в Claude</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 15 / 30</span>
+          <p class="ft-q-text">Можно ли загрузить аудиофайл (.m4a) прямо в проект?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q15" value="a"><span>Технически можно, но Claude его не «услышит» — нужна расшифровка в текст.</span></label>
+            <label><input type="radio" name="q15" value="b"><span>Да, Claude понимает любые аудиофайлы.</span></label>
+            <label><input type="radio" name="q15" value="c"><span>Нет, аудио вообще нельзя добавлять в файлы проекта.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Файл загрузится, но для Claude это «слепой» бинарник. Сначала прогони через расшифровку (любой голос-в-текст сервис) — потом подавай в проект готовым текстом.</div>
+          <div class="ft-hint">Перечитай → <a href="04-claude-projects.html">Модуль 04 · Проекты в Claude</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 05 · Кейс: бизнес-процесс (3 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="05" data-module-href="05-case-process.html" data-module-title="05 · Кейс: бизнес-процесс">
+        <div class="ft-group-head">
+          <span class="ft-group-num">05</span>
+          <span class="ft-group-title">Кейс: бизнес-процесс</span>
+          <span class="ft-group-count">3 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 16 / 30</span>
+          <p class="ft-q-text">С чего начинается описание процесса?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q16" value="a"><span>С шаблона в Word — открыл и заполняешь.</span></label>
+            <label><input type="radio" name="q16" value="b"><span>С голосового 3–5 минут «как у меня всё устроено» без структуры.</span></label>
+            <label><input type="radio" name="q16" value="c"><span>С митинга с командой и сбора требований.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Шаблон навязывает чужую логику. Голосовое — твоё мышление как есть. Структуру навесит AI, а голос даёт контекст быстро и без потерь.</div>
+          <div class="ft-hint">Перечитай → <a href="05-case-process.html">Модуль 05 · Кейс: процесс</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 17 / 30</span>
+          <p class="ft-q-text">Что должно быть в промпте на описание процесса, чтобы AI не «налажал»?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q17" value="a"><span>Подробно перечислить все этапы заранее в промпте.</span></label>
+            <label><input type="radio" name="q17" value="b"><span>Сказать «пиши длинно и красиво».</span></label>
+            <label><input type="radio" name="q17" value="c"><span>Строка «задай 5 уточняющих вопросов перед финальным документом».</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Та самая магическая строка. AI задаёт вопросы → ты отвечаешь → AI генерирует точный документ, а не предположение.</div>
+          <div class="ft-hint">Перечитай → <a href="05-case-process.html">Модуль 05 · Кейс: процесс</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 18 / 30</span>
+          <p class="ft-q-text">AI задал тебе вопрос, ответ кажется «и так очевидно». Что делать?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q18" value="a"><span>Пропустить — AI и сам разберётся.</span></label>
+            <label><input type="radio" name="q18" value="b"><span>Всё равно ответить — AI кладёт ответ в контекст и использует дальше.</span></label>
+            <label><input type="radio" name="q18" value="c"><span>Написать «это очевидно, не задавай больше таких вопросов».</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Очевидное для тебя — не очевидное для AI. И часто ответ в одной строке меняет всё дальше: вытаскивает скрытую логику, которую ты сам не замечал.</div>
+          <div class="ft-hint">Перечитай → <a href="05-case-process.html">Модуль 05 · Кейс: процесс</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 06 · Кейс: Excel (3 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="06" data-module-href="06-case-excel.html" data-module-title="06 · Кейс: Excel-шаблон">
+        <div class="ft-group-head">
+          <span class="ft-group-num">06</span>
+          <span class="ft-group-title">Кейс: Excel-шаблон</span>
+          <span class="ft-group-count">3 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 19 / 30</span>
+          <p class="ft-q-text">Как ставить задачу AI на переделку Excel?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q19" value="a"><span>Технически: «вынеси колонку H в блок A1:A5».</span></label>
+            <label><input type="radio" name="q19" value="b"><span>На смысл: «настройки сверху, расчёт ниже, дашборд итогов».</span></label>
+            <label><input type="radio" name="q19" value="c"><span>Просто «сделай нормально, ты же AI».</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> AI хорошо переводит смысл в формулы и структуру. Хуже — в адресации ячеек. Опиши, как должно работать для пользователя — он соберёт.</div>
+          <div class="ft-hint">Перечитай → <a href="06-case-excel.html">Модуль 06 · Кейс: Excel</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 20 / 30</span>
+          <p class="ft-q-text">Сколько формул AI смог проверить без ошибок в нашем кейсе?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q20" value="a"><span>10 — большего AI пока не умеет.</span></label>
+            <label><input type="radio" name="q20" value="b"><span>30 — это лимит.</span></label>
+            <label><input type="radio" name="q20" value="c"><span>120 — все 120 формул, 0 ошибок после верификации.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Реальный кейс из сессии: 120 формул, проверка с строкой «сверь все формулы» — 0 ошибок. Excel — одна из самых надёжных областей для AI.</div>
+          <div class="ft-hint">Перечитай → <a href="06-case-excel.html">Модуль 06 · Кейс: Excel</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 21 / 30</span>
+          <p class="ft-q-text">Можно ли в одном промпте сразу попросить «переделай Excel и сделай автозабор позиций из ТЗ»?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q21" value="a"><span>Да — чем больше задач, тем лучше AI разберётся.</span></label>
+            <label><input type="radio" name="q21" value="b"><span>Не стоит — это две разные задачи. Сначала шаблон, потом отдельный чат про автозабор.</span></label>
+            <label><input type="radio" name="q21" value="c"><span>Да, но только в Opus — он умнее.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Одна задача = один чат. Переделка шаблона и парсер ТЗ — разные сущности. Смешивать — получать кашу. Каждая задача — свой контекст и свой результат.</div>
+          <div class="ft-hint">Перечитай → <a href="06-case-excel.html">Модуль 06 · Кейс: Excel</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Модуль 07 · 40 идей (3 вопроса)
+           ============================================================ -->
+      <div class="ft-group" data-module="07" data-module-href="07-growth-zones.html" data-module-title="07 · 40 идей автоматизации">
+        <div class="ft-group-head">
+          <span class="ft-group-num">07</span>
+          <span class="ft-group-title">40 идей автоматизации</span>
+          <span class="ft-group-count">3 вопроса</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 22 / 30</span>
+          <p class="ft-q-text">Что должно быть на входе в этот модуль?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q22" value="a"><span>Голосовое описание процесса.</span></label>
+            <label><input type="radio" name="q22" value="b"><span>Готовый файл «описание процесса» из модуля 05 — структурированный документ.</span></label>
+            <label><input type="radio" name="q22" value="c"><span>Финансовый отчёт компании.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Каждый шаг пайплайна — на выходе документ для следующего шага. Зоны роста ищутся не из «головы», а из формализованного описания. Без него — гадание на кофейной гуще.</div>
+          <div class="ft-hint">Перечитай → <a href="07-growth-zones.html">Модуль 07 · 40 идей</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 23 / 30</span>
+          <p class="ft-q-text">Зачем формула SCORE в промпте?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q23" value="a"><span>Чтобы AI считал стоимость в рублях.</span></label>
+            <label><input type="radio" name="q23" value="b"><span>Чтобы у каждой идеи был ID для CRM.</span></label>
+            <label><input type="radio" name="q23" value="c"><span>Чтобы 40 идей автоматически отсортировались по объективным критериям.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Без SCORE 40 идей — это «всё надо автоматизировать». С SCORE — ранжированный список, где топ-5 закрывает 80% эффекта. Переход от брейнсторма к плану.</div>
+          <div class="ft-hint">Перечитай → <a href="07-growth-zones.html">Модуль 07 · 40 идей</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 24 / 30</span>
+          <p class="ft-q-text">Сколько идей из 40 брать в работу первыми?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q24" value="a"><span>Топ-5 первой волны (SCORE ≥ 14.5, сложность ≤ 2). Внедряем за 3 недели.</span></label>
+            <label><input type="radio" name="q24" value="b"><span>Все 40 параллельно — экономим время.</span></label>
+            <label><input type="radio" name="q24" value="c"><span>Только одну, самую любимую.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Это закон 80/20: 5 идей дают 80% эффекта. Параллельно 40 — это выгорание. Одна — слишком медленно. Топ-5 за 3 недели — рабочий ритм.</div>
+          <div class="ft-hint">Перечитай → <a href="07-growth-zones.html">Модуль 07 · 40 идей</a></div>
+        </div>
+      </div>
+
+      <!-- ============================================================
+           Сквозной кейс / финал (6 вопросов)
+           ============================================================ -->
+      <div class="ft-group" data-module="pipeline" data-module-href="pipeline.html" data-module-title="Сквозной кейс">
+        <div class="ft-group-head">
+          <span class="ft-group-num">★</span>
+          <span class="ft-group-title">Сквозной кейс</span>
+          <span class="ft-group-count">6 вопросов</span>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 25 / 30</span>
+          <p class="ft-q-text">Зачем нужен файл CLAUDE.md в проекте Claude?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q25" value="a"><span>Чтобы Claude знал, какой версии модели его запускать.</span></label>
+            <label><input type="radio" name="q25" value="b"><span>Чтобы каждый чат внутри проекта стартовал с понимания: кто я, что делаю, какой контекст.</span></label>
+            <label><input type="radio" name="q25" value="c"><span>Это хранилище паролей и API-ключей для проекта.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> CLAUDE.md — системная инструкция, которую Claude автоматически читает в начале каждого чата. Без неё AI стартует «с пустоты».</div>
+          <div class="ft-hint">Перечитай → <a href="claude-md.html">Инструкция проекта</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="c">
+          <span class="ft-q-num">Вопрос 26 / 30</span>
+          <p class="ft-q-text">Кто пишет CLAUDE.md?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q26" value="a"><span>Я сам с нуля — это мой проект.</span></label>
+            <label><input type="radio" name="q26" value="b"><span>Anthropic-команда генерирует автоматически.</span></label>
+            <label><input type="radio" name="q26" value="c"><span>AI пишет на основе моего голосового / текстового контекста, я только проверяю.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — C.</b> Главный приём всего курса: не пиши инструкцию сам. Дай AI свой контекст голосом — он соберёт CLAUDE.md за минуту.</div>
+          <div class="ft-hint">Перечитай → <a href="claude-md.html">Инструкция проекта</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 27 / 30</span>
+          <p class="ft-q-text">Зачем нужно начинать пайплайн с голосового, а не сразу с текста?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q27" value="a"><span>Голосом я выкладываю контекст быстрее и подробнее, чем когда печатаю.</span></label>
+            <label><input type="radio" name="q27" value="b"><span>Голос даёт более качественный текст после расшифровки.</span></label>
+            <label><input type="radio" name="q27" value="c"><span>AI лучше понимает аудио, чем текст.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Печатаешь — фильтруешь и теряешь контекст. Голосом — выкладываешь свободно, как живому человеку. Расшифровка не идеальна, но AI причешет.</div>
+          <div class="ft-hint">Перечитай → <a href="pipeline.html">Сквозной кейс</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 28 / 30</span>
+          <p class="ft-q-text">Чем «описание процесса» отличается от «аудита процесса»?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q28" value="a"><span>Описание короче, аудит длиннее. Других различий нет.</span></label>
+            <label><input type="radio" name="q28" value="b"><span>Описание — связный текст для нового сотрудника. Аудит — формальные таблицы (входы/выходы/роли/риски/KPI).</span></label>
+            <label><input type="radio" name="q28" value="c"><span>Аудит можно сделать только вручную.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Два формата с разными целями. Описание — для онбординга. Аудит — для поиска узких мест. Без таблиц — не найдёшь, где ломается.</div>
+          <div class="ft-hint">Перечитай → <a href="pipeline.html">Сквозной кейс</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="b">
+          <span class="ft-q-num">Вопрос 29 / 30</span>
+          <p class="ft-q-text">Какая строка в промпте парсера спецификации — самая важная для качества данных?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q29" value="a"><span>«Я закупаю сетевое оборудование (Cisco, APC)».</span></label>
+            <label><input type="radio" name="q29" value="b"><span>«НИКОГДА не выдумывай данные. Если поле не указано — пиши UNCERTAIN».</span></label>
+            <label><input type="radio" name="q29" value="c"><span>«Используй формат Markdown и CSV для таблицы».</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — B.</b> Это спасает от часа исправления выдуманных артикулов. Дешёвое UNCERTAIN вместо дорогой галлюцинации. Ключевая строка любого продакшн-промпта.</div>
+          <div class="ft-hint">Перечитай → <a href="pipeline.html">Сквозной кейс</a></div>
+        </div>
+
+        <div class="ft-question" data-correct="a">
+          <span class="ft-q-num">Вопрос 30 / 30</span>
+          <p class="ft-q-text">Можно ли применить этот пайплайн к другой области (не закупкам)?</p>
+          <div class="ft-options">
+            <label><input type="radio" name="q30" value="a"><span>Да, пайплайн масштабируется: те же 5 шагов работают для маркетинга, найма, операционки.</span></label>
+            <label><input type="radio" name="q30" value="b"><span>Нет, он специфичен для закупок и B2B-Center.</span></label>
+            <label><input type="radio" name="q30" value="c"><span>Только частично: шаги 1–2 универсальны, 3–5 — нет.</span></label>
+          </div>
+          <div class="ft-explain"><b>Правильно — A.</b> Замени контекст с «закупки» на любой другой — пройдут те же 5 шагов с теми же артефактами. Пайплайн — это методология, а не предметная область.</div>
+          <div class="ft-hint">Перечитай → <a href="pipeline.html">Сквозной кейс</a></div>
+        </div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" id="big-submit" type="button">Получить аккредитацию</button>
+        <button class="ft-reset" id="big-reset" type="button">Пройти заново</button>
+      </div>
+
+      <!-- Сертификат заполняется JS-ом после прохождения -->
+      <div class="cert" id="cert" style="display:none">
+        <div class="cert-head">
+          <span class="cert-stamp">Аккредитация AI-оператора</span>
+          <span class="cert-org">AI-справочник Роме · v6</span>
+        </div>
+        <h2 class="cert-name" data-cert-name>—</h2>
+        <p class="cert-sub" data-cert-sub>Прошёл финальное тестирование по 30 вопросам справочника.</p>
+
+        <div class="cert-grid">
+          <div class="cert-cell score">
+            <div class="k">результат</div>
+            <div class="v"><span data-cert-score>0</span> / 30</div>
+          </div>
+          <div class="cert-cell">
+            <div class="k">точность</div>
+            <div class="v" data-cert-pct>0%</div>
+          </div>
+          <div class="cert-cell">
+            <div class="k">уровень</div>
+            <div class="v"><span class="cert-rank" data-cert-rank>—</span></div>
+          </div>
+        </div>
+
+        <p class="cert-msg" data-cert-msg>—</p>
+
+        <div class="cert-actions">
+          <button class="cert-btn" id="cert-copy" type="button">Скопировать результат</button>
+          <button class="cert-btn ghost" id="cert-share" type="button">Печать / в PDF</button>
+        </div>
+
+        <div class="cert-foot">
+          <div class="cert-sign">
+            Аккредитовал: <b>Дмитрий Форман</b>
+          </div>
+          <div class="cert-sign" data-cert-date>—</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div>
+    <strong>AI-справочник</strong> · Роме · v6 · final
+    <span style="opacity:.6;"> · обновлён 03.05.2026</span>
+  </div>
+  <div>
+    <a href="index.html">↑ к карте</a> · <a href="08-checklists.html">Шаблоны →</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  const test = document.getElementById('big-test');
+  if (!test) return;
+
+  const questions = test.querySelectorAll('.ft-question');
+  const total = questions.length;
+  const progressNum = test.querySelector('[data-progress-num]');
+  const progressBar = test.querySelector('[data-progress-bar]');
+  const progressPct = test.querySelector('[data-progress-pct]');
+
+  function updateProgress() {
+    let answered = 0;
+    questions.forEach(q => {
+      if (q.querySelector('input:checked')) answered++;
+    });
+    const pct = total ? Math.round((answered / total) * 100) : 0;
+    if (progressNum) progressNum.textContent = answered;
+    if (progressBar) progressBar.style.width = pct + '%';
+    if (progressPct) progressPct.textContent = pct + '%';
+  }
+
+  test.addEventListener('change', (e) => {
+    if (e.target && e.target.matches('input[type="radio"]')) updateProgress();
+  });
+  updateProgress();
+
+  const cert = document.getElementById('cert');
+  const submit = document.getElementById('big-submit');
+  const reset = document.getElementById('big-reset');
+  const nameInput = document.getElementById('cert-name');
+
+  const certName  = cert.querySelector('[data-cert-name]');
+  const certSub   = cert.querySelector('[data-cert-sub]');
+  const certScore = cert.querySelector('[data-cert-score]');
+  const certPct   = cert.querySelector('[data-cert-pct]');
+  const certRank  = cert.querySelector('[data-cert-rank]');
+  const certMsg   = cert.querySelector('[data-cert-msg]');
+  const certDate  = cert.querySelector('[data-cert-date]');
+
+  function gradeFor(score) {
+    if (score >= 27) return {
+      cls: 'senior', label: 'Senior AI-оператор',
+      msg: '<b>Усвоил всё.</b> Можешь обучать других. Иди и применяй на следующих задачах — справочник тебе больше не нужен в качестве учебника, только как шпаргалка.'
+    };
+    if (score >= 22) return {
+      cls: 'middle', label: 'Middle',
+      msg: '<b>Базу понял прочно.</b> Готов работать самостоятельно. Перечитай разделы, где ошибся — и можно в боевой режим без оглядки.'
+    };
+    if (score >= 15) return {
+      cls: 'junior', label: 'Junior',
+      msg: '<b>Половину поймал.</b> Стоит вернуться к слабым модулям и ещё раз пройти «Сквозной кейс» — после него многое склеится.'
+    };
+    return {
+      cls: 'trainee', label: 'Trainee',
+      msg: '<b>Перечитай справочник внимательно.</b> Это не страшно — материал плотный. Иди по карте на главной странице по порядку, потом пересдавай.'
+    };
+  }
+
+  // Очистка XSS — простая
+  function safeName(s) {
+    return (s || '').toString().trim().slice(0, 40)
+      .replace(/[<>"'&]/g, c => ({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','&':'&amp;'}[c]));
+  }
+
+  function fmtDate() {
+    const d = new Date();
+    const dd = String(d.getDate()).padStart(2,'0');
+    const mm = String(d.getMonth()+1).padStart(2,'0');
+    return `${dd}.${mm}.${d.getFullYear()}`;
+  }
+
+  submit.addEventListener('click', () => {
+    let score = 0;
+    questions.forEach(q => {
+      const correctValue = q.dataset.correct;
+      const inputs = q.querySelectorAll('input[type="radio"]');
+      const chosen = q.querySelector('input:checked');
+      inputs.forEach(inp => {
+        const label = inp.closest('label');
+        if (!label) return;
+        label.classList.remove('is-chosen', 'is-correct');
+        if (inp.value === correctValue) label.classList.add('is-correct');
+        if (inp === chosen) label.classList.add('is-chosen');
+      });
+      if (chosen && chosen.value === correctValue) {
+        score++;
+        q.classList.remove('is-wrong');
+        q.classList.add('is-correct');
+      } else {
+        q.classList.remove('is-correct');
+        q.classList.add('is-wrong');
+      }
+    });
+
+    const pct = total ? Math.round((score / total) * 100) : 0;
+    const grade = gradeFor(score);
+    const name = safeName(nameInput.value);
+
+    certName.innerHTML = name ? `${name} <em>—&nbsp;${grade.label}</em>` : `Аккредитация: <em>${grade.label}</em>`;
+    certSub.textContent = name
+      ? `Прошёл финальное тестирование по справочнику AI-первой работы.`
+      : `Прошёл финальное тестирование по справочнику AI-первой работы. Введи имя выше — попадёт в сертификат.`;
+    certScore.textContent = score;
+    certPct.textContent = pct + '%';
+    certRank.textContent = grade.label;
+    certRank.className = 'cert-rank ' + grade.cls;
+    certMsg.innerHTML = grade.msg;
+    certDate.innerHTML = `Дата: <b>${fmtDate()}</b>`;
+
+    cert.style.display = 'block';
+    test.classList.add('is-graded');
+    submit.style.display = 'none';
+
+    setTimeout(() => {
+      cert.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 100);
+  });
+
+  reset.addEventListener('click', () => {
+    questions.forEach(q => {
+      q.classList.remove('is-correct', 'is-wrong');
+      q.querySelectorAll('label').forEach(l => l.classList.remove('is-chosen', 'is-correct'));
+      q.querySelectorAll('input[type="radio"]').forEach(i => i.checked = false);
+    });
+    cert.style.display = 'none';
+    test.classList.remove('is-graded');
+    submit.style.display = '';
+    updateProgress();
+    test.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Скопировать результат в буфер
+  const copyBtn = document.getElementById('cert-copy');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const score = certScore.textContent;
+      const name = nameInput.value.trim() || 'AI-оператор';
+      const rank = certRank.textContent;
+      const text = `Аккредитация AI-оператора\n${name} — ${rank}\nРезультат: ${score} / 30\nДата: ${fmtDate()}\nАккредитовал: Дмитрий Форман\nИсточник: AI-справочник v6`;
+      try {
+        await navigator.clipboard.writeText(text);
+        copyBtn.textContent = '✓ Скопировано';
+        setTimeout(() => copyBtn.textContent = 'Скопировать результат', 1600);
+      } catch (e) {
+        copyBtn.textContent = 'Не получилось';
+      }
+    });
+  }
+
+  // Печать
+  const shareBtn = document.getElementById('cert-share');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', () => window.print());
+  }
+})();
+</script>
+</body>
+</html>

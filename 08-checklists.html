@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шаблоны и чек-листы · AI-справочник Роме</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html"><span class="dot"></span><b>AI-справочник</b><i>Роме</i></a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html" class="is-active">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Модуль 08 · 8 минут чтения</span>
+      <h1>Чек-листы и шаблоны:<br><em>всё в одном месте</em>.</h1>
+      <p class="lead">
+        Это страница-«рабочий стол». Сюда возвращайся, когда надо быстро взять промпт,
+        освежить чек-лист или вспомнить порядок действий. Все шаблоны — копируемые
+        одной кнопкой. Все ошибки — собранные после двухчасовой сессии.
+      </p>
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~10 мин</span>
+        <span class="pill-meta"><span class="k">промптов</span>6 общих + 5 по этапам</span>
+        <span class="pill-meta"><span class="k">усилителей</span>5 фраз</span>
+        <span class="pill-meta"><span class="k">файлов</span>8 из обучения</span>
+      </div>
+    </div>
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/04-project-structure.png" alt="Структура — промпты, чек-листы, ошибки">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 08</div>
+        <div class="ph-name">Шаблоны и чек-листы — собранные</div>
+        <p class="ph-prompt">Premium liquid-glass illustration. Карточка «Шаблоны» в центре с расходящимися линиями к меньшим карточкам: «Промпт», «Чек-лист», «Ошибки», «План недели».</p>
+        <span class="ph-file">images/08-templates.png</span>
+      </div>
+      <span class="badge">Копировать в работу</span>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="Содержание">
+    <div class="toc-head"><span class="e">Содержание</span><a href="index.html">↩ карта</a></div>
+    <div class="toc-group">
+      <p class="toc-group-label">Старт</p>
+      <ul class="toc-list">
+        <li><a href="#week"><span class="num">01</span><span class="ttl">План первой недели</span></a></li>
+        <li><a href="#files"><span class="num">02</span><span class="ttl">Файлы из обучения</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Шаблоны промптов</p>
+      <ul class="toc-list">
+        <li><a href="#p1"><span class="num">03</span><span class="ttl">№ 1 · общий</span></a></li>
+        <li><a href="#p2"><span class="num">04</span><span class="ttl">№ 2 · «напиши промпт»</span></a></li>
+        <li><a href="#p3"><span class="num">05</span><span class="ttl">№ 3 · CLAUDE.md</span></a></li>
+        <li><a href="#p4"><span class="num">06</span><span class="ttl">№ 4 · описать процесс</span></a></li>
+        <li><a href="#p5"><span class="num">07</span><span class="ttl">№ 5 · зоны роста</span></a></li>
+        <li><a href="#p6"><span class="num">08</span><span class="ttl">№ 6 · критика</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">По этапам пайплайна</p>
+      <ul class="toc-list">
+        <li><a href="#stages"><span class="num">09</span><span class="ttl">5 промптов по шагам</span></a></li>
+        <li><a href="#boosters"><span class="num">10</span><span class="ttl">Промпты-усилители</span></a></li>
+        <li><a href="#models"><span class="num">11</span><span class="ttl">Шпаргалка моделей</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Финал</p>
+      <ul class="toc-list">
+        <li><a href="#mistakes"><span class="num">12</span><span class="ttl">Карта ошибок</span></a></li>
+        <li><a href="test.html"><span class="num">→</span><span class="ttl">К тестированию</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Reference</span>
+      <span><b>Версия</b> 2.0</span>
+      <span><b>Связано</b> <a class="link" href="pipeline.html">Pipeline</a></span>
+    </div>
+
+    <h2 id="week"><span class="num">01</span> Чек-лист: «первая неделя»</h2>
+    <p>Если только начинаешь — этот порядок даёт максимальный эффект при минимуме затрат.</p>
+
+    <ol class="steps">
+      <li>
+        <div class="st-title">День 1 · завести Claude и Perplexity</div>
+        <div class="st-text">Платный Claude — необязательно. Бесплатных лимитов хватит на старт.</div>
+      </li>
+      <li>
+        <div class="st-title">День 1 · создать первый Project</div>
+        <div class="st-text">Любая твоя рабочая область. «Закупки», «Маркетинг», «Управление командой».</div>
+      </li>
+      <li>
+        <div class="st-title">День 2 · записать голосовое 5 минут о процессе</div>
+        <div class="st-text">«Как у меня всё устроено». Без структуры. Расшифровать → положить в проект.</div>
+      </li>
+      <li>
+        <div class="st-title">День 2 · попросить Claude написать <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a></div>
+        <div class="st-text">Промпт ниже (№ 3). Положить ответ в Project Instructions.</div>
+      </li>
+      <li>
+        <div class="st-title">День 3 · описать процесс через AI</div>
+        <div class="st-text">По шаблону <a class="link" href="05-case-process.html">модуля 05</a>. С 5 уточняющими. Документ за 30 минут.</div>
+      </li>
+      <li>
+        <div class="st-title">День 4 · найти зоны роста</div>
+        <div class="st-text">Промпт № 5. С 4 уточняющими. 30–50 идей с приоритетами.</div>
+      </li>
+      <li>
+        <div class="st-title">День 5–7 · запустить топ-3 идеи первой волны</div>
+        <div class="st-text">Не все 40. Берёшь 3 с самым быстрым эффектом. Эту неделю — внедряешь.</div>
+      </li>
+    </ol>
+
+    <h2 id="files"><span class="num">02</span> Файлы из обучения</h2>
+    <p>Все артефакты, которые мы сделали 1 мая. Кликабельны — открываются в браузере или редакторе.</p>
+
+    <div class="grid grid-2">
+      <div class="glass">
+        <span class="e">шаг 0 · проект</span>
+        <h4>Системная инструкция</h4>
+        <p><a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> — кладётся в Project Instructions. Подробно — в <a class="link" href="claude-md.html">отдельной статье</a>.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 2 · текст</span>
+        <h4>Описание процесса</h4>
+        <p><a class="file-link md" href="files/процесс_работы_Ромы.md" target="_blank" rel="noopener">процесс_работы_Ромы.md</a> — связный документ для нового сотрудника. Сделан из голосового за 30 минут.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 3 · аудит</span>
+        <h4>Формальный аудит</h4>
+        <p><a class="file-link md" href="files/аудит_процесса_Ромы.md" target="_blank" rel="noopener">аудит_процесса_Ромы.md</a> — таблицы (входы/выходы/роли/риски/KPI) для поиска узких мест.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 4 · план</span>
+        <h4>План оптимизации (40 идей)</h4>
+        <p><a class="file-link md" href="files/план_оптимизации_процесса.md" target="_blank" rel="noopener">план_оптимизации_процесса.md</a> — со SCORE и волнами. То же в Excel: <a class="file-link xlsx" href="files/идеи_оптимизации.xlsx" target="_blank" rel="noopener">идеи_оптимизации.xlsx</a>.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 5 · промпт</span>
+        <h4>Промпт-парсер спецификаций</h4>
+        <p><a class="file-link md" href="files/промпт_парсер_спецификации.md" target="_blank" rel="noopener">промпт_парсер_спецификации.md</a> — копировать в Claude Project. Запускает работу каждый раз.</p>
+      </div>
+      <div class="glass">
+        <span class="e">бонус · план</span>
+        <h4>План внедрения топ-1</h4>
+        <p><a class="file-link md" href="files/сессия_01_AI_парсер_спецификации.md" target="_blank" rel="noopener">сессия_01_AI_парсер_спецификации.md</a> — план первого дня внедрения парсера в работу.</p>
+      </div>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">логика</div>
+      <p>Каждый файл — артефакт одного шага пайплайна и вход в следующий. Это не «куча папок», а пять документов, связанных между собой. Промежуточные легко переделать: переписал описание — получил новый аудит — получил новый план идей.</p>
+    </div>
+
+    <h2 id="p1"><span class="num">03</span> Шаблон № 1 · общий промпт</h2>
+    <p>Универсальная рамка. Держи как сниппет в заметках.</p>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[КТО Я]</span> <span class="v">{роль, ниша, география, размер}</span>
+
+<span class="h">[ЗАДАЧА]</span> <span class="v">{одной фразой — что нужно сделать}</span>
+
+<span class="h">[ОГРАНИЧЕНИЯ]</span>
+— <span class="v">{что не нужно делать}</span>
+— <span class="v">{какие инструменты не использовать}</span>
+
+<span class="h">[ФОРМАТ РЕЗУЛЬТАТА]</span>
+<span class="v">{Excel / Markdown / список / письмо / схема + объём}</span>
+
+<span class="h">[КОНТЕКСТ]</span>
+<span class="v">{все детали — что у тебя уже есть, что пробовал, твои данные}</span>
+
+<span class="com">// если первый запрос — попроси задать 5 уточняющих вопросов
+// перед тем, как генерировать финал.</span></pre>
+    </div>
+
+    <h2 id="p2"><span class="num">04</span> Шаблон № 2 · «напиши мне промпт»</h2>
+    <p>Главный лайфхак курса. Когда лень писать промпт самому.</p>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Напиши мне промпт для другой нейросети, который сделает <span class="v">{что}</span>.
+
+<span class="h">[ВВОДНЫЕ]</span>
+<span class="v">{здесь — голосом или текстом, всё что приходит в голову:
+кто я, что хочу, какой контекст, какие данные есть}</span>
+
+<span class="h">[ТРЕБОВАНИЯ К ПРОМПТУ]</span>
+— Структура: кто я / задача / ограничения / формат / контекст.
+— Поставь правильный режим (попросить вопросы или сразу делать).
+— Напиши коротко и по-деловому.</pre>
+    </div>
+
+    <h2 id="p3"><span class="num">05</span> Шаблон № 3 · инструкция Claude-проекта (CLAUDE.md)</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt">В этом проекте задачи связаны с <span class="v">{область}</span>.
+
+Я <span class="v">{кто я + ниша + география}</span>.
+
+Сформулируй инструкцию для тебя самого:
+1. Кто я — кратко и по делу.
+2. Какие задачи мы тут будем решать.
+3. Что точно нельзя делать (избегать).
+4. В каком формате я обычно жду результат.
+5. Какие у меня есть инструменты (Excel, Notion, etc).
+
+Пиши коротко, по-деловому, без воды.
+
+<span class="com">// Перед финалом задай мне 3–5 уточняющих вопросов.</span></pre>
+    </div>
+
+    <p>Подробно про создание <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> — в <a class="link" href="claude-md.html">отдельной статье</a>.</p>
+
+    <h2 id="p4"><span class="num">06</span> Шаблон № 4 · описать бизнес-процесс</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Изучи приложенные файлы и опиши мой бизнес-процесс структурно.
+
+<span class="h">[ФОРМАТ]</span>
+— Название процесса
+— Границы (вход / выход)
+— Этапы (по шагам)
+— Роли и зоны ответственности
+— Точки принятия решений
+— Используемые инструменты
+— KPI
+
+<span class="h">[ПРАВИЛА]</span>
+— Сначала задай 5 уточняющих вопросов перед финалом.
+— Не выдумывай. Если не уверен — спрашивай.
+— Без воды.</pre>
+    </div>
+
+    <h2 id="p5"><span class="num">07</span> Шаблон № 5 · найти зоны роста</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Изучи описание процесса и найди 30–50 зон роста за счёт AI и
+автоматизации.
+
+<span class="h">[РЕЖИМ]</span>
+1. Перечитай. Отметь развилки.
+2. Перед генерацией — задай 4 уточняющих вопроса:
+   — Кто будет внедрять?
+   — Готов ли нанять людей?
+   — Какой бюджет на инструменты в месяц?
+   — В каком формате нужен итог?
+3. Только после ответов — генерируй.
+
+<span class="h">[ИТОГ]</span>
+Список инициатив, разбитый на волны (быстрые / средние / глубокие).
+По каждой:
+  — что делает
+  — какой эффект (часы / деньги / снижение риска)
+  — что нужно для внедрения
+  — оценка цены в месяц
+SCORE = Эффект×2 + СнижениеЧеловека×1.5 + Скорость×1.5
+        − Сложность − Поддержка</pre>
+    </div>
+
+    <h2 id="p6"><span class="num">08</span> Шаблон № 6 · критика и перепроверка</h2>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt">Перепроверь свой предыдущий ответ.
+
+— Где он слабый?
+— Что я бы как предприниматель отверг сразу?
+— Какие риски ты не учёл?
+— Какие ошибки в фактах / цифрах?
+
+Сделай улучшенную версию: что заменить и почему.</pre>
+    </div>
+
+    <div class="aside mint">
+      <div class="lbl">бонус</div>
+      <p>Скопируй ответ Claude в ChatGPT с теми же вопросами. Третий взгляд ловит то, что первая нейросеть «защищает» как своё.</p>
+    </div>
+
+    <h2 id="stages"><span class="num">09</span> Промпты по шагам пайплайна</h2>
+    <p>Те же промпты, что мы использовали в <a class="link" href="pipeline.html">сквозном кейсе</a> — теперь под копирование. Идут по порядку, каждый — на свой шаг.</p>
+
+    <h3>Шаг 1 · Создать CLAUDE.md (отдать инструкцию AI-у)</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="com">// этот промпт превращает голосовое описание твоего бизнеса в системную инструкцию проекта</span>
+
+<span class="h">[ЗАДАЧА]</span>
+Ты — Claude, я создаю проект для работы со мной. Напиши инструкцию для самого
+себя (файл CLAUDE.md), который будет лежать в начале каждого нашего чата.
+
+<span class="h">[ВВОДНЫЕ]</span>
+<span class="v">{сюда — расшифровка голосового про твой бизнес: кто ты, ниша,
+география, чем занимаешься, какие инструменты, что хочешь от AI}</span>
+
+<span class="h">[СТРУКТУРА CLAUDE.md]</span>
+1. Контекст проекта — кто я и о чём проект
+2. Рабочий процесс — что я делаю каждый день
+3. Задачи, с которыми помогает AI
+4. Принципы — что точно нельзя делать (избегать)
+5. Формат результата — как мне обычно нужны ответы
+
+<span class="com">// перед финалом задай мне 3–5 уточняющих вопросов</span>
+<span class="com">// пиши коротко, без воды</span></pre>
+    </div>
+
+    <h3>Шаг 2 · Описание процесса из голосового</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Изучи приложенную расшифровку голосовых и опиши мой
+бизнес-процесс структурированно — связным текстом для нового сотрудника.
+
+<span class="h">[ФОРМАТ]</span>
+— Название процесса
+— Границы (вход / выход)
+— Этапы (по шагам)
+— Роли и зоны ответственности
+— Точки принятия решений
+— Используемые инструменты
+— KPI
+
+<span class="h">[ПРАВИЛА]</span>
+— Сначала задай 5 уточняющих вопросов перед финалом.
+— Не выдумывай факты. Если не уверен — спрашивай.
+— Без воды.</pre>
+    </div>
+
+    <h3>Шаг 3 · Формальный аудит процесса</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+На основе описания процесса (из шага 2) сделай формальный аудит.
+Цель — найти узкие места и подготовить вход для поиска зон роста.
+
+<span class="h">[ФОРМАТ — таблицы]</span>
+1. Этапы и их Входы / Выходы / Роли / Инструменты
+2. Точки принятия решений и развилки
+3. Риски и потери времени
+4. KPI: что меряем, что не меряем
+
+<span class="h">[ПРАВИЛА]</span>
+— Не пересказ. Аналитика. Где у процесса слабые места?
+— Если по описанию что-то непонятно — задай вопрос, не выдумывай.</pre>
+    </div>
+
+    <h3>Шаг 4 · Поиск зон роста с формулой SCORE</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="h">[ЗАДАЧА]</span>
+Изучи описание + аудит процесса и найди в нём 30–50 зон роста за счёт
+автоматизации и AI.
+
+<span class="h">[РЕЖИМ]</span>
+Перед генерацией — задай 4 уточняющих вопроса:
+  — Кто будет внедрять руками?
+  — Готов ли нанять людей?
+  — Какой бюджет на инструменты в месяц?
+  — В каком формате нужен итог?
+
+<span class="h">[ФОРМУЛА SCORE для каждой идеи]</span>
+SCORE = Эффект×2 + СнижениеЧеловека×1.5 + Скорость×1.5
+        − Сложность×1 − Поддержка×1
+Диапазон: −10 … +25
+
+<span class="h">[ИТОГ]</span>
+Список идей, отсортированный по SCORE, разбитый на волны:
+  — первая волна: SCORE ≥ 14.5, сложность ≤ 2 (за 3 недели)
+  — вторая: средние эффекты
+  — третья: глубокие изменения
+По каждой: что делает / эффект / что нужно / оценка цены в месяц.</pre>
+    </div>
+
+    <h3>Шаг 5 · Промпт-парсер (производственный)</h3>
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="com">// шаблон финального производственного промпта — кладётся в Project,
+// запускает работу каждый раз. Адаптируй под свою задачу</span>
+
+Ты — AI-ассистент для <span class="v">{задача: парсинг спецификаций / разбор писем / etc}</span>.
+
+<span class="h">[КОНТЕКСТ]</span>
+— <span class="v">{ниша, география, какие данные приходят на вход}</span>
+— <span class="v">{в каком формате присылают: PDF, Excel, текст}</span>
+
+<span class="h">[ТВОЯ ЗАДАЧА]</span>
+Когда я загружаю файл, ты выдаёшь <span class="v">{итоговый формат: таблица, список, …}</span>:
+1. <span class="v">{поле 1}</span>
+2. <span class="v">{поле 2}</span>
+…
+
+<span class="h">[ПРАВИЛА — самое важное]</span>
+1. <span class="s">НИКОГДА не выдумывай данные.</span>
+   Если поле не указано — пиши <span class="s">UNCERTAIN</span>.
+2. Сохраняй наименования полностью.
+3. Если входные данные плохого качества — пометь <span class="s">"ТРЕБУЕТ ПРОВЕРКИ"</span>.
+
+<span class="h">[ВАЖНО]</span>
+Я лучше потрачу 10 секунд на твоё "UNCERTAIN" и проверю руками,
+чем час на исправление выдуманных данных.</pre>
+    </div>
+
+    <h2 id="boosters"><span class="num">10</span> Промпты-усилители</h2>
+    <p>Короткие фразы, которые добавляешь в любой промпт. Каждая — отдельный приём, проверенный на нашей сессии.</p>
+
+    <div class="grid grid-2">
+      <article class="glass mint">
+        <span class="e">экономит ~80% доработки</span>
+        <h4>«Сначала задай 5 уточняющих вопросов»</h4>
+        <p>Превращает разовый запрос в диалог. AI ловит дыры в логике, ты отвечаешь — и получаешь точный документ, а не предположение.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">против галлюцинаций</span>
+        <h4>«Если не уверен — пиши UNCERTAIN, не выдумывай»</h4>
+        <p>Главная строка любого продакшн-промпта. Дешёвое UNCERTAIN вместо часа правки выдуманных артикулов или цифр.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">критика</span>
+        <h4>«Перепроверь себя как предприниматель — где слабо?»</h4>
+        <p>AI часто соглашается со своим предыдущим ответом. Эта фраза заставляет его встать в роль критика и найти, что бы ты как заказчик отверг.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">итерация</span>
+        <h4>«Сделай v2: что заменить и почему»</h4>
+        <p>Не «исправь», не «улучши» — а явная вторая версия с пояснением правок. Видно, что и зачем поменялось.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">факт-чек</span>
+        <h4>«Не утверждай, если не на 100% уверен. Помечай [?]»</h4>
+        <p>AI любит звучать уверенно, даже когда не знает. Эта фраза заставляет его явно помечать догадки.</p>
+      </article>
+      <article class="glass mint">
+        <span class="e">разделение задач</span>
+        <h4>«Сделай только X. Y — обсудим в следующем чате»</h4>
+        <p>AI пытается решить все задачи разом, и в итоге никакую толком. Это ограничение даёт чистый результат по одному артефакту.</p>
+      </article>
+    </div>
+
+    <h2 id="models"><span class="num">11</span> Шпаргалка: какую модель / нейросеть брать</h2>
+    <p>Не «вкл/выкл AI», а правильный инструмент под задачу. Главные ошибки — на середине таблицы.</p>
+
+    <h3>Модели Claude</h3>
+    <div class="grid grid-3">
+      <article class="glass">
+        <span class="e">по умолчанию</span>
+        <h4>Sonnet</h4>
+        <p>90% задач — на отлично. Не сжигает лимит. Ставь его, если не уверен.</p>
+      </article>
+      <article class="glass">
+        <span class="e">для размышлений</span>
+        <h4>Opus</h4>
+        <p>Стратегия, сложный аудит, нестандартные кейсы. Дороже и медленнее — оправдано не всегда.</p>
+      </article>
+      <article class="glass">
+        <span class="e">массовая обработка</span>
+        <h4>Haiku</h4>
+        <p>Парсер 1000 SKU, классификация писем, простые операции. В 10 раз быстрее и дешевле Opus.</p>
+      </article>
+    </div>
+
+    <h3>Какую нейросеть выбрать</h3>
+    <div class="grid grid-3">
+      <article class="glass">
+        <span class="e">Claude</span>
+        <h4>Мозг</h4>
+        <p>Длинные тексты, документы, аналитика, кейсы, аудит. Главная рабочая лошадка для серьёзной работы.</p>
+      </article>
+      <article class="glass">
+        <span class="e">ChatGPT</span>
+        <h4>Болталка + картинки</h4>
+        <p>Быстрая консультация, генерация изображений, креатив. И — критика того, что сделал Claude.</p>
+      </article>
+      <article class="glass">
+        <span class="e">Perplexity</span>
+        <h4>Поисковик с интернетом</h4>
+        <p>Когда нужны свежие данные: цены, конкуренты, статистика, новости. Со ссылками на источники.</p>
+      </article>
+    </div>
+
+    <div class="aside lavender">
+      <div class="lbl">правило</div>
+      <p>Если задача не масштабная и не критичная — Sonnet + Claude. Если данные с интернета — Perplexity. Если нужна вторая пара глаз — другая нейросеть. Не нужно «лучшего» — нужно адекватное под задачу.</p>
+    </div>
+
+    <h2 id="mistakes"><span class="num">12</span> Карта типичных ошибок</h2>
+    <p>«Грабли», которые мы прошли за два часа. Можно сразу пропустить.</p>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Печатать вместо голосового</h4>
+        <p>Печатая, выкладываешь 30–40% контекста. Голосом — 80%. Разница огромная.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Не просить «задай вопросы сначала»</h4>
+        <p>Без этого AI рисует документ-предположение. Половина — мимо.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Скачивать файлы и грузить в чат</h4>
+        <p>Если работаешь в Project — кладёшь туда. AI видит файлы во всех чатах.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Использовать самую сложную модель «по умолчанию»</h4>
+        <p>Opus для простых задач — это сожжённый лимит. Sonnet — рабочая.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Делать всё в одном чате</h4>
+        <p>Описание процесса, поиск зон роста, переделка Excel — это разные чаты в проекте.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">не делать</span>
+        <h4>Не перепроверять факты</h4>
+        <p>AI может сказать, что ты выступал на конференции, на которой никогда не был. Перепроверка — это привычка.</p>
+      </article>
+    </div>
+
+    <a class="cta-banner" href="test.html">
+      <span class="cta-tag">Готов к финалу?</span>
+      <span class="cta-title">Аккредитация AI-оператора · 30 вопросов</span>
+      <span class="cta-desc">Один тест по всему справочнику. После — сертификат с уровнем (Senior / Middle / Junior / Trainee) от Дмитрия Формана.</span>
+      <span class="cta-arrow">К тестированию →</span>
+    </a>
+
+    <div class="aside lavender">
+      <div class="lbl">главное</div>
+      <p>Если получишь «Senior» — поздравляю, Ром. Усвоил всё. Иди и делай. Если меньше — не страшно: после теста рядом с каждой ошибкой будет ссылка на нужный модуль, перечитал — и пересдавай.</p>
+    </div>
+
+    <div class="pager">
+      <a href="07-growth-zones.html"><span class="k">← модуль 07</span><span class="t">40 зон роста</span></a>
+      <a class="next" href="test.html"><span class="k">далее →</span><span class="t">Финальное тестирование</span></a>
+    </div>
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div><strong>AI-справочник</strong> · Роме · v6 · модуль 08 · финал<span style="opacity:.6;"> · 02.05.2026</span></div>
+  <div><a href="index.html">↑ к карте</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

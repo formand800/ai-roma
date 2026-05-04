@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-справочник Роме</title>
+<meta name="description" content="Личный справочник Ромы по работе с AI: пайплайн, шаблоны, чек-листы, викторины с оценкой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">
+    <span class="dot"></span>
+    <b>AI-справочник</b>
+    <i>Роме</i>
+  </a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html" class="is-active">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Личный справочник · обновлён 02.05.2026</span>
+      <h1>Ром, привет.<br>Это твой <em>AI-справочник.</em></h1>
+      <p class="lead">
+        Собрал из нашего разговора 1 мая. Внутри — то, что мы делали руками: как
+        разложить процесс, как писать <span class="term" data-tip="Промпт — техзадание для AI. Пять блоков: кто я, задача, не нужно, формат, контекст. Без контекста модель догадывается — обычно не туда.">промпт</span>, как настроить
+        <span class="term" data-tip="Project в Claude — это «папка» с инструкцией, файлами и историей. Положил один раз — и каждый чат внутри проекта стартует с пониманием.">проект</span> в Claude, как создать инструкцию
+        <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a>.
+        Без обещаний и без воды.
+      </p>
+
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">модулей</span>10</span>
+        <span class="pill-meta"><span class="k">шаблонов</span>6+</span>
+        <span class="pill-meta"><span class="k">тест</span>30 вопросов · аккредитация</span>
+        <span class="pill-meta"><span class="k">источник</span>сессия 2ч 08мин</span>
+      </div>
+
+      <div class="note-roma">
+        Файлы внутри текста — кликабельные, открываются прямо отсюда. Викторины — после
+        каждого крупного шага, плюс финальный тест с оценкой в конце пайплайна.
+        Если что-то непонятно — скажи, обновим.
+      </div>
+    </div>
+
+    <figure class="hero-art">
+      <img src="images/01-context-cloud.png" alt="Контекст втекает в облако понимания">
+      <span class="badge">Контекст → понимание</span>
+    </figure>
+  </div>
+</header>
+
+<!-- Запись сессии -->
+<section style="padding-top: 24px;">
+  <div class="wrap">
+    <span class="eyebrow">запись встречи</span>
+    <h2 class="h2">Сессия 1 мая · полная запись.</h2>
+    <p class="lead tight">Если хочешь увидеть, как именно мы делали всё это руками — посмотри. Справочник — конспект встречи, видео — она сама.</p>
+
+    <div class="video-embed">
+      <button class="lite-yt"
+              type="button"
+              data-yt-id="xpdg5bVQXZ8"
+              aria-label="Воспроизвести запись сессии">
+        <img
+          src="https://i.ytimg.com/vi/xpdg5bVQXZ8/maxresdefault.jpg"
+          onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xpdg5bVQXZ8/hqdefault.jpg';"
+          alt="Превью видео: запись сессии 1 мая"
+          loading="lazy"
+          decoding="async">
+        <span class="lite-yt-tag">YouTube · 2 ч 08 мин</span>
+        <svg class="lite-yt-play" viewBox="0 0 68 48" aria-hidden="true">
+          <path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74 0 13.05 0 24 0 24s0 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C68 34.95 68 24 68 24s0-10.95-1.48-16.26z" fill="#f00"/>
+          <path d="M45 24L27 14v20" fill="#fff"/>
+        </svg>
+        <span class="lite-yt-title">Сессия · Дмитрий Форман × Рома · 1 мая 2026</span>
+      </button>
+    </div>
+
+    <div class="video-meta">
+      <span><b>Длительность</b> 2 ч 08 мин</span>
+      <span><b>Дата</b> 01.05.2026</span>
+      <span><b>На YouTube</b> <a class="link" href="https://youtu.be/xpdg5bVQXZ8" target="_blank" rel="noopener">youtu.be/xpdg5bVQXZ8 ↗</a></span>
+    </div>
+
+    <div class="video-note" id="video-note-localfile">
+      Похоже, страница открыта по протоколу <code class="inline">file://</code>. YouTube не разрешает встраивание из локальных файлов — клик по превью откроет ролик в новой вкладке. Когда выложишь сайт на любой хостинг (или запустишь локально через <code class="inline">python3 -m http.server 8000</code>) — плеер заиграет прямо здесь.
+    </div>
+  </div>
+</section>
+
+<!-- Что внутри -->
+<section style="padding-top: 24px;">
+  <div class="wrap">
+    <span class="eyebrow">что внутри</span>
+    <h2 class="h2">Краткое содержание — за минуту.</h2>
+    <p class="lead">Если совсем нет времени — посмотри сюда, поймёшь, чем мы занимались.</p>
+
+    <div class="grid grid-3">
+      <article class="glass peach reveal">
+        <span class="e">часть 1 · понимание</span>
+        <h4>Как разговаривать с AI</h4>
+        <p>Пять блоков промпта. Главный лайфхак: не пиши промпт сам — попроси AI его написать. Внизу страницы есть мини-конструктор — попробуй прямо сейчас.</p>
+      </article>
+      <article class="glass lavender reveal">
+        <span class="e">часть 2 · процесс</span>
+        <h4>Как мы получили твой план</h4>
+        <p>От <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> до плана с 40 идеями. Шаг за шагом, с цитатами и таблицей топ-5.</p>
+      </article>
+      <article class="glass mint reveal">
+        <span class="e">часть 3 · в работу</span>
+        <h4>Что делать руками</h4>
+        <p>Шаблоны промптов под копирование. Чек-лист первой недели. Карта типичных ошибок.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Все статьи -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">карта статей</span>
+    <h2 class="h2">Все статьи. Кликабельны.</h2>
+    <p class="lead tight">Сгруппировал по логике — от понимания основ к конкретным шаблонам. Поиск работает по названиям и описаниям.</p>
+
+    <div class="search-bar">
+      <span class="search-icon">⌕</span>
+      <input type="text" placeholder="Найти по названию или описанию (например: «промпт», «excel», «зоны роста»)" aria-label="Поиск по статьям">
+      <button class="search-clear" aria-label="Очистить">×</button>
+    </div>
+
+    <p class="search-empty" style="display:none; color: var(--ink-3); margin: 6px 0 14px;">Ничего не нашлось. Попробуй другой запрос.</p>
+
+    <div class="big-grid">
+
+      <a class="big-card featured reveal" data-search="голос стратегия сквозной кейс полный pipeline пайплайн аудит план промпт парсер 14 мин викторины claude.md инструкция" href="pipeline.html">
+        <div class="mod-row">
+          <span class="mod-no">СКВОЗНОЙ КЕЙС</span>
+          <span class="mod-tag">★ начни здесь</span>
+        </div>
+        <div class="mod-title">Голос → стратегия. Полный кейс на твоём проекте.</div>
+        <div class="mod-desc">От создания CLAUDE.md до плана с 40 идеями. С 4 короткими викторинами по ходу.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="cherry" data-search="claude.md инструкция проекта файл системный промпт контекст" href="claude-md.html">
+        <div class="mod-row">
+          <span class="mod-no">ИНСТРУКЦИЯ ПРОЕКТА</span>
+          <span class="mod-tag">★ важно</span>
+        </div>
+        <div class="mod-title">CLAUDE.md — инструкция, которую AI пишет себе сам</div>
+        <div class="mod-desc">Как мы за 5 минут создали системную инструкцию проекта. Почему это первое, что нужно сделать — и почему не стоит писать самому.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="warm" data-search="промпт анатомия пять блоков лайфхак контекст" href="02-prompt.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 02</span>
+          <span class="mod-tag">базовый навык</span>
+        </div>
+        <div class="mod-title">Промпт: пять блоков, которые меняют всё</div>
+        <div class="mod-desc">Контекст, кто я, что хочу, что не хочу, формат результата. Плюс лайфхак, который убирает половину работы.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="cool" data-search="зачем сейчас мотивация три тезиса нейронки" href="01-why-now.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 01</span>
+          <span class="mod-tag">мотивация</span>
+        </div>
+        <div class="mod-title">Зачем сейчас и почему «потом» уже не работает</div>
+        <div class="mod-desc">Три тезиса, объясняющие, почему AI — не очередная модная штука, а смена правил игры.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="cool" data-search="инструменты chatgpt claude perplexity haiku sonnet opus болталка мозг поисковик" href="03-tools.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 03</span>
+          <span class="mod-tag">инструменты</span>
+        </div>
+        <div class="mod-title">ChatGPT, Claude, Perplexity — кого использовать когда</div>
+        <div class="mod-desc">Простой выбор «по весовой категории»: болталка, мозг, поисковик. Почему Haiku/Sonnet/Opus — это про деньги и время.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="cool" data-search="проекты claude инструкция файлы голосовые история" href="04-claude-projects.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 04</span>
+          <span class="mod-tag">рабочая среда</span>
+        </div>
+        <div class="mod-title">Проекты в Claude: ассистент, который помнит вас</div>
+        <div class="mod-desc">Как один раз настроить инструкцию и больше не объяснять контекст. Файлы, голосовые, история.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="green" data-search="кейс бизнес процесс закупки тендеры голосовое описание 30 минут" href="05-case-process.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 05</span>
+          <span class="mod-tag">кейс № 1</span>
+        </div>
+        <div class="mod-title">Кейс: описать бизнес-процесс закупок за 30 минут</div>
+        <div class="mod-desc">Реальное описание тендерной воронки — от поиска до подписания договора, поданное нейросети так, чтобы она поняла.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="green" data-search="кейс excel шаблон расчёт тендера до после маржа курс" href="06-case-excel.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 06</span>
+          <span class="mod-tag">кейс № 2</span>
+        </div>
+        <div class="mod-title">Кейс: переделать Excel-шаблон расчёта тендера</div>
+        <div class="mod-desc">Что было — каша из формул, что стало — управляемый шаблон с настройками сверху и расчётом снизу.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="ink" data-search="40 зон роста стратегия score формула волны приоритезация" href="07-growth-zones.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 07</span>
+          <span class="mod-tag">стратегия</span>
+        </div>
+        <div class="mod-title">40 зон роста, отсортированных по эффекту</div>
+        <div class="mod-desc">Как из «всё надо автоматизировать» получить «вот эти пять — первыми, остальные — потом». Со SCORE по формуле.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+
+      <a class="big-card reveal" data-accent="ink" data-search="чек-листы шаблоны промпты копирование первая неделя ошибки" href="08-checklists.html">
+        <div class="mod-row">
+          <span class="mod-no">МОДУЛЬ 08</span>
+          <span class="mod-tag">собрано вместе</span>
+        </div>
+        <div class="mod-title">Чек-листы и шаблоны: всё в одном месте</div>
+        <div class="mod-desc">6 готовых промптов под копирование, чек-лист первой недели, карта типичных ошибок. Минимум воды, максимум копипасты.</div>
+        <span class="mod-cta">Открыть <span class="arrow">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Файлы проекта -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">материалы проекта</span>
+    <h2 class="h2">Документы из нашей сессии.</h2>
+    <p class="lead tight">Все файлы, которые мы сделали 1 мая. Кликабельны — открываются в браузере / редакторе.</p>
+
+    <div class="grid grid-3">
+      <div class="glass">
+        <span class="e">проект</span>
+        <h4>Инструкция Claude</h4>
+        <p><a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> — системный промпт проекта, который мы создали. Подробно — в <a class="link" href="claude-md.html">отдельной статье</a>.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаги 2–4</span>
+        <h4>Описание процесса и аудит</h4>
+        <p><a class="file-link md" href="files/процесс_работы_Ромы.md" target="_blank" rel="noopener">процесс_работы_Ромы.md</a> и <a class="file-link md" href="files/аудит_процесса_Ромы.md" target="_blank" rel="noopener">аудит_процесса_Ромы.md</a> — два главных артефакта.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 4</span>
+        <h4>План и идеи оптимизации</h4>
+        <p><a class="file-link md" href="files/план_оптимизации_процесса.md" target="_blank" rel="noopener">план_оптимизации_процесса.md</a> и <a class="file-link xlsx" href="files/идеи_оптимизации.xlsx" target="_blank" rel="noopener">идеи_оптимизации.xlsx</a> с 40 идеями и SCORE.</p>
+      </div>
+      <div class="glass">
+        <span class="e">шаг 5</span>
+        <h4>Готовый промпт-парсер</h4>
+        <p><a class="file-link md" href="files/промпт_парсер_спецификации.md" target="_blank" rel="noopener">промпт_парсер_спецификации.md</a> — копировать в Claude Project.</p>
+      </div>
+      <div class="glass">
+        <span class="e">бонус</span>
+        <h4>План обучения</h4>
+        <p><a class="file-link md" href="files/сессия_01_AI_парсер_спецификации.md" target="_blank" rel="noopener">сессия_01_AI_парсер_спецификации.md</a> — план на день, как внедрить топ-1 идею.</p>
+      </div>
+      <div class="glass">
+        <span class="e">бонус</span>
+        <h4>Транскрипт сессии</h4>
+        <p><a class="file-link docx" href="files/Транскрипт_беседы_очищенный.docx" target="_blank" rel="noopener">Транскрипт_беседы_очищенный.docx</a> — 198 реплик с таймкодами.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Promp builder -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">мини-инструмент</span>
+    <h2 class="h2">Собери промпт прямо сейчас.</h2>
+    <p class="lead tight">Заполни пять полей — внизу появится готовый промпт. Можешь скопировать и вставить в Claude.</p>
+
+    <div class="builder">
+      <h3>Конструктор промпта · 5 блоков</h3>
+      <p class="desc">Подсказки в полях — пример формата. Заполняй в свободной форме.</p>
+
+      <div class="builder-row">
+        <label>[КТО Я]</label>
+        <input data-block="who" type="text" placeholder="Закупщик в РФ, тендеры на B2B-Center, оборудование из Китая">
+      </div>
+      <div class="builder-row">
+        <label>[ЗАДАЧА]</label>
+        <input data-block="task" type="text" placeholder="Сделай Excel-шаблон расчёта тендера">
+      </div>
+      <div class="builder-row">
+        <label>[НЕ НУЖНО]</label>
+        <input data-block="not" type="text" placeholder="Не предлагай ERP-систему — у меня Excel">
+      </div>
+      <div class="builder-row">
+        <label>[ФОРМАТ]</label>
+        <input data-block="format" type="text" placeholder="Готовый .xlsx: настройки сверху, расчёт ниже, дашборд итогов">
+      </div>
+      <div class="builder-row">
+        <label>[КОНТЕКСТ]</label>
+        <textarea data-block="context" rows="2" placeholder="Прикрепил мой текущий шаблон. Маржа ≥30%, курс CNY/RUB ставлю руками"></textarea>
+      </div>
+
+      <pre class="builder-out"></pre>
+
+      <div class="builder-actions">
+        <button class="builder-btn copy" type="button"><span class="copy-text">Скопировать промпт</span><span class="check">✓ Скопировано</span></button>
+        <button class="builder-btn ghost reset" type="button">Очистить</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Краткий итог -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">что мы успели за 2 часа</span>
+    <h2 class="h2">Итог сессии 01.05.2026.</h2>
+    <p class="lead tight">Если кому-то будешь рассказывать — вот сжатая версия для пересказа.</p>
+
+    <ol class="steps">
+      <li class="reveal">
+        <div class="st-title">Создали проект и написали CLAUDE.md</div>
+        <div class="st-text">Не сами — попросили Claude написать инструкцию для самого себя. Получился <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> на 80 строк, который теперь живёт в начале каждого чата.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Разобрали анатомию промпта</div>
+        <div class="st-text">Пять блоков: кто я / задача / не нужно / формат / контекст. Контекст — главный.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Сравнили инструменты</div>
+        <div class="st-text">ChatGPT — болталка. Perplexity — поисковик с интернетом. Claude — мозг. По умолчанию Sonnet.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Описали процесс и сделали аудит</div>
+        <div class="st-text">Из двух голосовых получили <a class="file-link md" href="files/процесс_работы_Ромы.md" target="_blank" rel="noopener">описание процесса</a> и формальный <a class="file-link md" href="files/аудит_процесса_Ромы.md" target="_blank" rel="noopener">аудит v2.0</a> на 500 строк.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Получили план оптимизации</div>
+        <div class="st-text">40 идей со <span class="term" data-tip="SCORE = Эффект×2 + СнижениеЧеловека×1.5 + Скорость×1.5 − Сложность − Поддержка. Диапазон −10…+25.">SCORE</span>, топ-5 первой волны на 3 недели работы. Бюджет: 25–35 тыс ₽/мес.</div>
+      </li>
+    </ol>
+
+    <div class="aside">
+      <div class="lbl">помнишь</div>
+      <p>
+        Тогда был забавный момент: ты у ChatGPT спросил про концерт Лауренуса
+        в Москве, на котором сам был — а он уверенно ответил, что этот артист
+        никогда не выступал в России. Это и есть <span class="term" data-tip="Галлюцинация — когда AI уверенно выдаёт неправду. Лечится перепроверкой и инструкцией «не выдумывай факты».">галлюцинация</span>. Не страшно — лечится одной строчкой
+        «перепроверь себя» в промпте.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <strong>AI-справочник</strong> · Роме · v6 · final
+    <span style="opacity:.6;"> · обновлён 03.05.2026</span>
+  </div>
+  <div>
+    <a href="pipeline.html">К сквозному кейсу →</a> ·
+    <a href="test.html">Тестирование →</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

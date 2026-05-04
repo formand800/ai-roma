@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLAUDE.md — инструкция, которую AI пишет себе сам</title>
+<meta name="description" content="Как мы создали системный промпт проекта за 5 минут. Зачем это нужно и почему не стоит писать самому.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress"><div></div></div>
+
+<nav class="nav">
+  <a class="nav-logo" href="index.html">
+    <span class="dot"></span>
+    <b>AI-справочник</b>
+    <i>Роме</i>
+  </a>
+  <button class="nav-burger" type="button" aria-label="Меню"><span></span></button>
+  <div class="nav-links">
+    <a href="index.html">Главная</a>
+    <div class="nav-dd">
+      <button class="nav-dd-trigger is-active-section" type="button" aria-haspopup="true">Модули</button>
+      <div class="nav-dd-menu" role="menu">
+        <a href="pipeline.html"><span class="num">00</span><span>Сквозной кейс <small>полный пример</small></span></a>
+        <a href="01-why-now.html"><span class="num">01</span><span>Зачем сейчас</span></a>
+        <a href="02-prompt.html"><span class="num">02</span><span>Промпт: 5 блоков</span></a>
+        <a href="03-tools.html"><span class="num">03</span><span>ChatGPT vs Claude vs Perplexity</span></a>
+        <a href="04-claude-projects.html"><span class="num">04</span><span>Проекты в Claude</span></a>
+        <a href="05-case-process.html"><span class="num">05</span><span>Кейс: бизнес-процесс</span></a>
+        <a href="06-case-excel.html"><span class="num">06</span><span>Кейс: Excel-шаблон</span></a>
+        <a href="07-growth-zones.html"><span class="num">07</span><span>40 идей автоматизации</span></a>
+        <a href="claude-md.html" class="is-active"><span class="num">08</span><span>Инструкция проекта <small>CLAUDE.md</small></span></a>
+      </div>
+    </div>
+    <a href="08-checklists.html">Шаблоны</a>
+    <a href="test.html">Тестирование</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <span class="crumb">Статья · S2 · 6 минут чтения</span>
+      <h1>CLAUDE.md — инструкция,<br>которую AI <em>пишет себе сам</em>.</h1>
+      <p class="lead">
+        Помнишь, Ром, первое, что мы сделали в проекте Ромка_испанец — это создали
+        <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a>. Это маленький файл, в котором
+        живёт «всё, что Claude должен знать о тебе и проекте». Без него каждый чат
+        начинается с пустоты. С ним — стартует с понимания.
+      </p>
+
+      <div class="meta-pills">
+        <span class="pill-meta"><span class="k">время</span>~5 минут</span>
+        <span class="pill-meta"><span class="k">сложность</span>низкая</span>
+        <span class="pill-meta"><span class="k">эффект</span>каждый чат экономит ~5 мин преамбулы</span>
+        <span class="pill-meta"><span class="k">викторина</span>1 в конце</span>
+      </div>
+    </div>
+
+    <figure class="figure hero-art" style="margin: 0;">
+      <img src="images/04-project-structure.png" alt="Стеклянная карточка «Проект» в центре, от неё расходятся линии к карточкам «Инструкции», «Файлы», «Чаты», «ТЗ», «Excel», «Анализ», «Письмо»">
+      <div class="figure-fallback">
+        <div class="ph-tag">illustration · 06</div>
+        <div class="ph-name">Структура Project в Claude</div>
+        <p class="ph-prompt">
+          Premium liquid-glass illustration. Центральная стеклянная карточка с надписью
+          «Проект», от которой тонкими светящимися линиями расходятся три карточки:
+          «Инструкции», «Файлы», «Чаты». Дальше от них — мелкие карточки задач: «ТЗ»,
+          «Excel», «Анализ», «Письмо». Тёплый кремовый фон, мягкий свет от арочного окна,
+          растение в углу, перламутровые отблески. Минималистичная вектор-графика,
+          премиальный стиль (Apple WWDC25).
+        </p>
+        <span class="ph-file">images/04-project-structure.png</span>
+      </div>
+      <figcaption><b>Илл.</b> Project — центр, инструкция — один из трёх лучей.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="toc" aria-label="Содержание статьи">
+    <div class="toc-head">
+      <span class="e">Содержание</span>
+      <a href="index.html">↩ карта</a>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Что и зачем</p>
+      <ul class="toc-list">
+        <li><a href="#what"><span class="num">01</span><span class="ttl">Что такое CLAUDE.md</span></a></li>
+        <li><a href="#why"><span class="num">02</span><span class="ttl">Зачем он нужен</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">Как делали</p>
+      <ul class="toc-list">
+        <li><a href="#how"><span class="num">03</span><span class="ttl">Как мы его создали</span></a></li>
+        <li><a href="#prompt"><span class="num">04</span><span class="ttl">Промпт для генерации</span></a></li>
+        <li><a href="#result"><span class="num">05</span><span class="ttl">Что получилось</span></a></li>
+      </ul>
+    </div>
+    <div class="toc-group">
+      <p class="toc-group-label">В работу</p>
+      <ul class="toc-list">
+        <li><a href="#install"><span class="num">06</span><span class="ttl">Куда положить</span></a></li>
+        <li><a href="#mistakes"><span class="num">07</span><span class="ttl">Типичные ошибки</span></a></li>
+        <li><a href="#quiz"><span class="num">08</span><span class="ttl">Викторина</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <article>
+
+    <div class="doc-meta">
+      <span><b>Категория</b> Foundation</span>
+      <span><b>Файл</b> <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a></span>
+      <span><b>Версия</b> 1.0</span>
+      <span><b>Связано с</b> <a class="link" href="pipeline.html">Pipeline 01</a></span>
+    </div>
+
+    <h2 id="what"><span class="num">01</span> Что такое CLAUDE.md</h2>
+
+    <p>
+      <span class="term" data-tip="Системный промпт — постоянная инструкция для AI, которая загружается в начало каждого чата и не зависит от того, что пишут в самом чате.">Системный промпт</span>
+      проекта. Один файл, который Claude автоматически читает в начале каждого нового чата
+      внутри проекта. В нём — постоянный контекст: кто ты, чем занимаешься, какие
+      инструменты используешь, какой формат ответа предпочитаешь, что AI делать не должен.
+    </p>
+
+    <p>
+      Файл лежит в корне проекта. Имя стандартное — <code class="inline">CLAUDE.md</code>
+      (Markdown, читаемый и человеком, и моделью).
+    </p>
+
+    <div class="aside lavender">
+      <div class="lbl">аналогия</div>
+      <p>Если Project — это «папка», то CLAUDE.md — это «памятка для нового сотрудника на стене». Каждый раз, когда новый чат стартует, AI «читает» эту памятку и сразу понимает контекст. Тебе не нужно объяснять заново.</p>
+    </div>
+
+    <h2 id="why"><span class="num">02</span> Зачем он нужен</h2>
+
+    <p>Чтобы понять разницу — посмотри на два чата на одну и ту же задачу.</p>
+
+    <div class="compare">
+      <div class="col bad">
+        <div class="lbl">Без CLAUDE.md</div>
+        <p>Ты: «Помоги с тендером».<br>
+        AI: «Конечно! Какой тендер? В какой стране? Какая ниша?..»<br>
+        Ты: «B2B-Center, Россия, Cisco-аналоги из Китая, маржа 30%+...»<br>
+        AI: «Понял. А Excel какой? Курс какой?..»<br>
+        <em>(ещё 4 итерации уточнений…)</em></p>
+      </div>
+      <div class="col ok">
+        <div class="lbl">С CLAUDE.md</div>
+        <p>Ты: «Помоги с тендером».<br>
+        AI: «Какой именно? Если это новый — посмотри, маржа выше 30%? Если меньше — у тебя были случаи, когда мы шли на 25% за быстрые сделки.»<br>
+        <em>(сразу по делу — он уже знает контекст)</em></p>
+      </div>
+    </div>
+
+    <p>
+      Разница — на каждом чате ты экономишь минут 5–10 преамбулы. За неделю — час.
+      За месяц — день. Плюс качество ответов выше с первого хода: AI «знает» твою
+      специфику и не предлагает решения «для среднего бизнеса в среднем мире».
+    </p>
+
+    <h2 id="how"><span class="num">03</span> Как мы его создали</h2>
+
+    <p>
+      Главный приём: <strong>не пиши инструкцию сам — попроси AI её написать</strong>.
+      Это тот же лайфхак, что в <a class="link" href="02-prompt.html">«Анатомии промпта»</a>:
+      AI лучше нас помнит структуру и ничего не упускает.
+    </p>
+
+    <p>Шаги, которые мы прошли 1 мая:</p>
+
+    <ol class="steps">
+      <li class="reveal">
+        <div class="st-title">Создали Project в Claude</div>
+        <div class="st-text">Назвали «Ромка_испанец». Открыли вкладку «Custom Instructions» (она же — «Project Knowledge»).</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Сказали Claude в обычном чате</div>
+        <div class="st-text">«Слушай, я веду закупки оборудования из Китая через тендеры. Дима меня учит работать с AI. Напиши инструкцию для тебя самого: кто я, какие задачи мы будем решать, какой формат ответов, что нельзя делать».</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Получили готовый Markdown</div>
+        <div class="st-text">Claude выдал ~80 строк структурированного текста: контекст, рабочий процесс (pipeline закупок), список задач для AI, принципы, язык общения.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Прочитали, поправили 1–2 строчки</div>
+        <div class="st-text">Например, добавили имена («Ученик: Рома, Куратор: Дима») и уточнили язык общения. Заняло 30 секунд.</div>
+      </li>
+      <li class="reveal">
+        <div class="st-title">Скопировали в Custom Instructions проекта</div>
+        <div class="st-text">Сохранили. Готово. Каждый следующий чат внутри проекта стартует с этого знания.</div>
+      </li>
+    </ol>
+
+    <h2 id="prompt"><span class="num">04</span> Промпт, которым мы попросили его написать</h2>
+
+    <p>Этот промпт работает универсально. Подставь свою область — получишь свой CLAUDE.md.</p>
+
+    <div class="prompt-wrap">
+      <button class="prompt-copy" type="button">копировать</button>
+      <pre class="prompt"><span class="com">// Универсальный промпт для генерации CLAUDE.md</span>
+
+<span class="h">[КОНТЕКСТ]</span>
+Я создаю проект в Claude. Мне нужно написать
+системную инструкцию (CLAUDE.md), которую ты
+будешь читать в начале каждого чата внутри проекта.
+
+<span class="h">[ОБО МНЕ]</span>
+<span class="v">{кратко: ниша, география, что делаешь, кто рядом}</span>
+
+<span class="h">[ЗАДАЧА]</span>
+Напиши CLAUDE.md в формате Markdown. Внутри:
+1. Заголовок проекта (одна строка).
+2. Контекст: кто я, кто рядом, какие задачи решаем.
+3. Рабочий процесс (pipeline) — нумерованный список этапов.
+4. Список задач, с которыми AI помогает (5–8 пунктов).
+5. Формат работы: как мы взаимодействуем.
+6. Принципы: на чём мы стоим (никаких теоретических курсов
+   ради курсов и т.п.).
+7. Язык общения и стиль ответов.
+
+<span class="h">[ПРАВИЛА]</span>
+— Без воды.
+— Не выдумывай факты, если не указаны — пиши общо.
+— Используй реальные термины моей ниши.
+— Markdown с заголовками ##, ### и списками.
+
+<span class="h">[ПЕРЕД ФИНАЛОМ]</span>
+Если что-то непонятно про мою область — задай мне 3–5
+уточняющих вопросов. После моих ответов — генерируй финал.</pre>
+    </div>
+
+    <div class="aside">
+      <div class="lbl">главное правило</div>
+      <p>Строчка <em>«перед финалом задай мне 3–5 уточняющих вопросов»</em> — обязательна. Без неё AI выдаст красивый, но размытый шаблон. С ней — задаст вопросы про твою специфику, и инструкция получится твоя.</p>
+    </div>
+
+    <h2 id="result"><span class="num">05</span> Что получилось</h2>
+
+    <p>
+      Открой <a class="file-link md" href="files/CLAUDE.md" target="_blank" rel="noopener">CLAUDE.md</a> — посмотри что внутри.
+      Кратко, что там лежит:
+    </p>
+
+    <ul>
+      <li><strong>Заголовок проекта</strong> — «Закупки оборудования из Китая».</li>
+      <li><strong>Контекст</strong> — кто Рома, кто Дима, в чём суть обучения.</li>
+      <li><strong>Рабочий процесс</strong> — 9 этапов от тендерной площадки до приёмки оборудования.</li>
+      <li><strong>Задачи для AI</strong> — 8 типов помощи: анализ документации, поиск аналогов, расчёт экономики, и т.д.</li>
+      <li><strong>Формат сессий</strong> — как мы работаем (реальная задача → разбор → шаблон).</li>
+      <li><strong>Принципы обучения</strong> — никакой теории ради теории, всё на конкретике.</li>
+      <li><strong>Язык</strong> — русский с куратором, китайский/английский для поставщиков.</li>
+    </ul>
+
+    <p>
+      Этот файл — не для красоты. Он реально читается Claude в начале каждого чата.
+      Когда я пишу «помоги с тендером», AI уже знает: B2B-Center, Cisco-аналоги, маржа 30%+,
+      Дима как куратор, Рома как ученик.
+    </p>
+
+    <h2 id="install"><span class="num">06</span> Куда положить</h2>
+
+    <ol>
+      <li>Открой <a class="link" href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a>, перейди в свой Project.</li>
+      <li>В правом верхнем углу — кнопка <code class="inline">Edit Instructions</code> (или «настройки проекта»).</li>
+      <li>Открой текстовое поле «Custom Instructions» (или «System prompt», или «Project knowledge» — называется по-разному в зависимости от UI).</li>
+      <li>Вставь содержимое CLAUDE.md.</li>
+      <li>Сохрани. Готово.</li>
+    </ol>
+
+    <p>
+      Файл живёт там, пока ты его не удалишь. Можешь дополнять — например, после первой
+      сессии я бы добавил туда «уточнения по бизнесу: маржа ≥35%, поставка ≤60 дней,
+      финальное решение принимают Рома/Алла/Анна».
+    </p>
+
+    <div class="aside mint">
+      <div class="lbl">эволюция файла</div>
+      <p>CLAUDE.md — живой документ. Появляются новые правила (например, ты узнал, что AI постоянно предлагает 1С, а тебе она не нужна) → добавляешь строчку «не предлагай 1С». Через месяц у тебя файл в 2 раза больше — и AI работает в 2 раза точнее.</p>
+    </div>
+
+    <h2 id="mistakes"><span class="num">07</span> Типичные ошибки</h2>
+
+    <div class="grid grid-2">
+      <article class="glass peach">
+        <span class="e">ошибка 01</span>
+        <h4>Писать самому</h4>
+        <p>AI напишет лучше — он помнит структуру и ничего не упускает. Твоя задача: дать ему свой контекст и поправить 1–2 строки.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 02</span>
+        <h4>Сделать слишком общим</h4>
+        <p>«Я предприниматель, помоги с бизнесом» — бесполезно. Должна быть конкретика: ниша, география, инструменты, имена ключевых людей.</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 03</span>
+        <h4>Не обновлять</h4>
+        <p>Если месяц назад ты использовал 1С, а теперь Notion — обнови инструкцию. Иначе AI продолжит предлагать «выгрузку из 1С».</p>
+      </article>
+      <article class="glass peach">
+        <span class="e">ошибка 04</span>
+        <h4>Класть в каждый чат</h4>
+        <p>Не нужно. Достаточно положить один раз в Project Instructions — Claude автоматически подгрузит в начало каждого чата.</p>
+      </article>
+    </div>
+
+    <!-- Викторина в конце -->
+    <h2 id="quiz"><span class="num">08</span> Викторина · что усвоили</h2>
+    <p>Короткая проверка. Если усвоил — ответишь не задумываясь.</p>
+
+    <div class="final-test" id="ft-claude-md">
+
+      <span class="ft-tag">Тест · 4 вопроса</span>
+      <p class="ft-title">Проверка понимания · CLAUDE.md</p>
+      <p class="ft-desc">Каждый вопрос — один правильный ответ. После «Проверить» получишь оценку и пояснение по каждому пункту.</p>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 1 / 4</span>
+        <p class="ft-q-text">Что такое CLAUDE.md в проекте Claude?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qm1" value="a"><span>Это документ с описанием Claude и его моделей.</span></label>
+          <label><input type="radio" name="qm1" value="b"><span>Это системная инструкция проекта, которую Claude читает в начале каждого чата.</span></label>
+          <label><input type="radio" name="qm1" value="c"><span>Это инструкция Anthropic для разработчиков — как использовать API.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> CLAUDE.md — это твоя личная инструкция для проекта. Загружается автоматически в начало каждого чата внутри этого Project.</div>
+      </div>
+
+      <div class="ft-question" data-correct="c">
+        <span class="ft-q-num">Вопрос 2 / 4</span>
+        <p class="ft-q-text">Кто должен писать CLAUDE.md — ты или AI?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qm2" value="a"><span>Я сам, чтобы было полностью под мою специфику.</span></label>
+          <label><input type="radio" name="qm2" value="b"><span>AI должен сгенерировать без моего участия — он знает шаблон.</span></label>
+          <label><input type="radio" name="qm2" value="c"><span>AI пишет на основе моего контекста, я только проверяю и корректирую 1–2 строки.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — C.</b> AI помнит структуру и ничего не упускает. Твоё дело — дать ему контекст голосом или текстом и поправить 1–2 неточности. 5 минут вместо 30.</div>
+      </div>
+
+      <div class="ft-question" data-correct="a">
+        <span class="ft-q-num">Вопрос 3 / 4</span>
+        <p class="ft-q-text">Какая строка в промпте генерации CLAUDE.md — самая важная?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qm3" value="a"><span>«Перед финалом задай мне 3–5 уточняющих вопросов».</span></label>
+          <label><input type="radio" name="qm3" value="b"><span>«Используй формат Markdown».</span></label>
+          <label><input type="radio" name="qm3" value="c"><span>«Без воды».</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — A.</b> Без этой строки AI выдаёт красивый, но размытый шаблон. С ней — спрашивает про твою специфику. Это та же тема, что в шаге 2 пайплайна.</div>
+      </div>
+
+      <div class="ft-question" data-correct="b">
+        <span class="ft-q-num">Вопрос 4 / 4</span>
+        <p class="ft-q-text">Куда нужно положить готовый CLAUDE.md?</p>
+        <div class="ft-options">
+          <label><input type="radio" name="qm4" value="a"><span>В каждый новый чат, в самое начало — копией.</span></label>
+          <label><input type="radio" name="qm4" value="b"><span>В Custom Instructions / Project Knowledge один раз — Claude сам подгружает в каждый чат.</span></label>
+          <label><input type="radio" name="qm4" value="c"><span>В корневую папку моего компьютера, чтобы Claude его нашёл.</span></label>
+        </div>
+        <div class="ft-explain"><b>Правильно — B.</b> Один раз в настройках проекта — и забыл. Каждый чат внутри проекта стартует с этим контекстом автоматически.</div>
+      </div>
+
+      <div class="ft-actions">
+        <button class="ft-submit" type="button">Проверить</button>
+        <button class="ft-reset" type="button">Пройти заново</button>
+      </div>
+
+      <div class="ft-result"></div>
+    </div>
+
+    <div class="pager">
+      <a href="index.html">
+        <span class="k">← к карте</span>
+        <span class="t">Все статьи справочника</span>
+      </a>
+      <a class="next" href="pipeline.html">
+        <span class="k">читать дальше →</span>
+        <span class="t">Полный пайплайн от голоса до стратегии</span>
+      </a>
+    </div>
+
+  </article>
+</div>
+
+<button class="toc-fab" type="button" aria-label="Назад к содержанию">↑ К содержанию</button>
+
+<footer>
+  <div>
+    <strong>AI-справочник</strong> · Роме · v6 · CLAUDE.md
+    <span style="opacity:.6;"> · обновлён 02.05.2026</span>
+  </div>
+  <div>
+    <a href="index.html">↑ к карте</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
